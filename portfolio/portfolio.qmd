@@ -1,12 +1,14 @@
 ---
 title: "Portfolio"
 description: |
-  Five case studies covering model evaluation, XR interaction, real-time cognitive monitoring, psychophysical modeling, and memory. Each one walks from question to method to result.
+  Five case studies. The grader audit comes first: an apparent prompt effect that lived in the grader. The others cover XR interaction, real-time cognitive monitoring, psychophysical modeling, and memory.
 listing:
   - id: case-studies
     contents: "../projects/*.qmd"
     type: grid
-    sort: "date desc"
+    sort:
+      - "order"
+      - "date desc"
     categories: true
     grid-columns: 2
     fields: [title, description, date, categories, image]

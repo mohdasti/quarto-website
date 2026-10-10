@@ -1,5 +1,6 @@
 ---
 title: "Beyond the Lab: Photography"
+description: "35mm photographs. Off-hours work, separate from the research on AI model evaluation and human factors."
 toc: false
 format:
   html:

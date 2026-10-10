@@ -1,5 +1,6 @@
 ---
 title: "About Me"
+description: "Research Scientist at thebridge and PhD Candidate at UC Riverside. Model evaluation and measurement, grounded in human factors, psychophysics, and Bayesian modeling."
 image: /images/profile.jpg
 about:
   template: trestles
@@ -45,7 +46,7 @@ The central tool is a handgrip dual-task paradigm that combines concurrent isome
   </div>
   <div class="snapshot-item">
     <i class="fas fa-briefcase"></i>
-    <span>Human Factors · Quant UXR · Research Scientist (XR)</span>
+    <span>Model evaluation · Human Factors · Research Scientist</span>
   </div>
   <div class="snapshot-item">
     <i class="fas fa-camera"></i>
@@ -111,14 +112,20 @@ The central tool is a handgrip dual-task paradigm that combines concurrent isome
 </a>
 :::
 ::: {.edu-body}
-### Research Scientist, Research & Experiment Lead
+<!-- NDA-REVIEW
+[[CONFIRM: exact contract title]]
+[[CONFIRM: roundtable is public?]]
+-->
+### Research Scientist
 [thebridge Inc.]{.edu-org}
 
 [San Francisco, CA | Sep 2026 – Present]{.edu-years}
 
-- Contributing to roundtable, a research environment studying how humans and AI agents collaborate, deliberate, and decide together
-- Designing experiments for human × human and human × agent studies, with an emphasis on measurement validity
-- Developing evaluation methods so claims about joint decision-making can be tested rigorously
+- Designing measurement frameworks for scoring the quality of group deliberation from conversation transcripts: construct definitions, behaviorally anchored rating scales, and explicit rules for when an item cannot be assessed
+- Planning validation of human raters and LLM judges: reliability on ordinal ratings, human versus model agreement, and tests of whether an automated judge can stand in for a human annotator
+- Treating preprocessing as a source of measurement error: how splitting a conversation into units changes scores, tested with sensitivity analyses rather than assumed away
+- Building composite metrics with stated value choices and robustness checks across reasonable alternative specifications
+- Writing implementation specs and automated sanity checks so evaluation pipelines can be audited
 :::
 :::
 

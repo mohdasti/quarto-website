@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="How my research program is built through methods, computation, and rigor, beyond a generic résumé.">
+<meta name="description" content="Evaluation and measurement methods first, then the psychophysics, modeling, and computation behind them.">
 
 <title>Skills – Mohammad Dastgheib</title>
 <style>
@@ -93,13 +93,13 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
 <link rel="stylesheet" href="../assets/listing-default.css">
 
 
-<meta property="og:title" content="Mohammad Dastgheib | Human Factors &amp; UX Researcher">
-<meta property="og:description" content="PhD Candidate, UC Riverside. Psychophysics, pupillometry, Bayesian DDM, XR/HCI. Seeking Human Factors, Quant UXR, Research Scientist roles.">
+<meta property="og:title" content="Mohammad Dastgheib | Measuring what AI systems actually do">
+<meta property="og:description" content="Research Scientist at thebridge. Experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling.">
 <meta property="og:image" content="https://mdastgheib.com/images/profile.jpg">
 <meta property="og:site_name" content="Mohammad Dastgheib">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:title" content="Mohammad Dastgheib | Human Factors &amp; UX Researcher">
-<meta name="twitter:description" content="PhD Candidate at UC Riverside. Bayesian DDM, pupillometry, XR/HCI. Authorized to work in the U.S. without sponsorship.">
+<meta name="twitter:title" content="Mohammad Dastgheib | Measuring what AI systems actually do">
+<meta name="twitter:description" content="Research Scientist at thebridge. Experiments, rubrics and benchmarks for AI model evaluation. Authorized to work in the U.S. without sponsorship.">
 <meta name="twitter:image" content="https://mdastgheib.com/images/profile.jpg">
 <meta name="twitter:creator" content="@MoDastgheib">
 <meta name="twitter:card" content="summary_large_image">
@@ -285,6 +285,10 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
+    <a class="nav-link" href="../evaluation/index.html"> 
+<span class="menu-text">Evaluation</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../portfolio/index.html"> 
 <span class="menu-text">Work</span></a>
   </li>  
@@ -325,7 +329,8 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#core-research-methods" id="toc-core-research-methods" class="nav-link active" data-scroll-target="#core-research-methods">Core research methods</a></li>
+  <li><a href="#evaluation-methods" id="toc-evaluation-methods" class="nav-link active" data-scroll-target="#evaluation-methods">Evaluation methods</a></li>
+  <li><a href="#core-research-methods" id="toc-core-research-methods" class="nav-link" data-scroll-target="#core-research-methods">Core research methods</a></li>
   <li><a href="#experimental-design-and-data-collection" id="toc-experimental-design-and-data-collection" class="nav-link" data-scroll-target="#experimental-design-and-data-collection">Experimental design and data collection</a></li>
   <li><a href="#modeling-and-statistical-inference" id="toc-modeling-and-statistical-inference" class="nav-link" data-scroll-target="#modeling-and-statistical-inference">Modeling and statistical inference</a></li>
   <li><a href="#signal-processing-and-machine-learning" id="toc-signal-processing-and-machine-learning" class="nav-link" data-scroll-target="#signal-processing-and-machine-learning">Signal processing and machine learning</a></li>
@@ -350,7 +355,7 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
 
 <div>
   <div class="description">
-    How my research program is built through methods, computation, and rigor, beyond a generic résumé.
+    Evaluation and measurement methods first, then the psychophysics, modeling, and computation behind them.
   </div>
 </div>
 
@@ -368,6 +373,22 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
 
 
 <div class="skills-scan-section">
+
+  <div class="skills-group">
+    <h4 class="skills-group-label anchored">
+      <i class="fas fa-balance-scale"></i> Evaluation
+    </h4>
+    <div class="skills-group-badges">
+      <span class="skill-badge">Behaviorally Anchored Rubrics</span>
+      <span class="skill-badge">Not-Assessable Rules</span>
+      <span class="skill-badge">Human Rater Reliability (κ, ICC)</span>
+      <span class="skill-badge">Ordinal Rater Models</span>
+      <span class="skill-badge">Grader and Pipeline Audits</span>
+      <span class="skill-badge">Robustness across Specifications</span>
+      <span class="skill-badge">Human × Human and Human × Agent Studies</span>
+      <span class="skill-badge">LLM-Judge Validation (in progress)</span>
+    </div>
+  </div>
 
   <div class="skills-group">
     <h4 class="skills-group-label anchored">
@@ -444,13 +465,37 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
   Detailed methodology notes for technical reviewers below
 </p>
 <div class="page-lead">
-<p>This page describes how the <a href="../research/index.html">Research</a> program is implemented through methods, workflow, and computation. It is not a generic résumé. Where a method produced a concrete result, it links to where it was actually used. The dissertation toolkit fills the sections below; XR and interaction methods are grouped at the end as adjacent work.</p>
+<p>This page describes how the <a href="../research/index.html">Research</a> program is implemented through methods, workflow, and computation. It is not a generic résumé. Evaluation and measurement come first. Where a method produced a concrete result, it links to where it was actually used. The dissertation toolkit fills the later sections; XR and interaction methods are grouped at the end as adjacent work.</p>
 </div>
 <div class="link-row">
 <p><a href="../publications/index.html">Publications</a> <a href="../cv.html">CV</a></p>
 </div>
 <hr>
 <div class="section-card">
+<section id="evaluation-methods" class="level2">
+<h2 class="anchored" data-anchor-id="evaluation-methods">Evaluation methods</h2>
+<div class="skills-block">
+<section id="rubrics-and-grader-audits" class="level3">
+<h3 class="anchored" data-anchor-id="rubrics-and-grader-audits">Rubrics and grader audits</h3>
+<p>Behaviorally anchored scales, with an explicit rule for when an item cannot be assessed. The public example is a regex grader, not an LLM judge: <a href="../projects/grader-audit-case-study.html">Auditing the Grader</a>. Qwen 2.5 1.5B Instruct and Llama 3.2 1B Instruct produced the answers, and the apparent prompt effect lived in the grader.</p>
+</section>
+<section id="human-rater-reliability" class="level3">
+<h3 class="anchored" data-anchor-id="human-rater-reliability">Human rater reliability</h3>
+<p>Inter-rater reliability (κ and ICC) for annotation quality, from analyst teams labeling surgical video. That work is summarized under Research Assistant I on <a href="../about/index.html">About</a>.</p>
+</section>
+<section id="robustness" class="level3">
+<h3 class="anchored" data-anchor-id="robustness">Robustness</h3>
+<p>Sensitivity analyses and equivalence tests (TOST, ROPE) so a near-zero result has a bound, not just a nonsignificant p value. See <a href="../research/index.html">Research</a>.</p>
+</section>
+<section id="automated-judges" class="level3">
+<h3 class="anchored" data-anchor-id="automated-judges">Automated judges</h3>
+<p>LLM-judge validation is in progress: reliability on ordinal ratings, human versus model agreement, and whether an automated judge can stand in for a human annotator. I do not have a public agreement result to report yet. The published grader audit is the regex case above.</p>
+</section>
+</div>
+</section></div>
+<hr>
+<div class="section-card">
+
 <section id="core-research-methods" class="level2">
 <h2 class="anchored" data-anchor-id="core-research-methods">Core research methods</h2>
 <div class="skills-block">
@@ -1027,7 +1072,7 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Mohammad Dastgheib &nbsp;·&nbsp; Human Factors &amp; Quantitative UX Research</p>
+<p>© 2026 Mohammad Dastgheib &nbsp;·&nbsp; AI Model Evaluation · Human Factors · Quantitative UX Research</p>
 </div>   
     <div class="nav-footer-center">
 <p><a href="mailto:m.dastgheib@gmail.com" title="Email" aria-label="Email"> <i class="fas fa-envelope"></i> </a> <a href="https://linkedin.com/in/mdastgheib" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener"> <i class="fab fa-linkedin"></i> </a> <a href="https://scholar.google.com/citations?user=SNVpHcUAAAAJ" title="Google Scholar" aria-label="Google Scholar" target="_blank" rel="noopener"> <i class="ai ai-google-scholar"></i> </a> <a href="https://github.com/mohdasti" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"> <i class="fab fa-github"></i> </a> <a href="https://orcid.org/0000-0001-7684-3731" title="ORCID" aria-label="ORCID" target="_blank" rel="noopener"> <i class="ai ai-orcid"></i> </a></p>

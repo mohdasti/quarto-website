@@ -1,6 +1,7 @@
 ---
 title: "Case Study: A Psychophysiological Approach to Modeling Dual-Task Interference"
 date: "2025-06-01"
+order: 4
 format:
   html:
     toc: true

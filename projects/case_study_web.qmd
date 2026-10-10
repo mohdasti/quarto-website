@@ -2,6 +2,7 @@
 title: "XR Adaptive Modality: Case Study"
 author: "Mohammad Dastgheib"
 date: "2026-02-01"
+order: 2
 description: "I built a remote XR interaction testbed and evaluated whether a context-aware adaptive system can reduce gaze failure modes (e.g., Midas Touch slips: accidental activations) and workload under time pressure."
 outcome: "Remote XR testbed · Bayesian LBA · arXiv preprint"
 categories: ["XR/HCI", "Gaze Interaction", "Bayesian LBA", "Remote Study", "arXiv"]

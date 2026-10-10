@@ -3,6 +3,7 @@ title: "Surgeon Cognitive Dashboard: Case Study"
 subtitle: "A proof-of-concept cognitive state monitor for robotic surgery training with no wearables and real-time biosignal fusion"
 author: "Mohammad Dastgheib"
 date: "2025-10-01"
+order: 3
 image: ../images/surgical-dashboard.jpg
 description: "A proof-of-concept for a real-time analytics platform that uses pupillometry and motor-based metrics to predict a surgeon's cognitive state, inspired by my work at Surgical Science & Technology."
 outcome: "Live Shiny app deployed · XGBoost + Platt calibration · Zero wearables"

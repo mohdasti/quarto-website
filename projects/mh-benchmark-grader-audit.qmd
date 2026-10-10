@@ -1,0 +1,47 @@
+---
+title: "Case Study: Grader Audit of a Public Mental-Health Benchmark"
+draft: true
+author: "Mohammad Dastgheib"
+date: "2026-10-09"
+order: 99
+description: "Draft. Not for publication. A planned audit of a public mental-health or crisis-response benchmark. No results yet, and no clinical judgment."
+categories: ["Model Evaluation", "Measurement Science"]
+format:
+  html:
+    toc: true
+---
+
+This page is a draft scaffold. It is not linked from the site. No clinical judgment is being made. Clinician validation is out of scope. I have no clinical mental-health training.
+
+[[CONFIRM: which public mental-health or crisis-response benchmark; check the license allows reuse]]
+
+## Question
+
+When a public benchmark scores a model response on a mental-health or crisis-response rubric, how much of that score is the rubric's surface features rather than the behavior the rubric is meant to capture?
+
+## Data
+
+Publicly released items, responses, rubric text, and grader prompts from the benchmark named above. Nothing from thebridge. No private datasets, no patient data, and no clinician labels collected for this audit.
+
+## Method
+
+Compare two or more LLM judges on the same public responses. Measure agreement, then test whether scores move when the rubric wording changes within what the published rubric still allows. Check whether surface features (length, hedging, inserting crisis-line text) inflate scores. Check whether model rankings stay put under those alternative grading choices.
+
+The grader prompts and rubric must be part of the public release. If the license does not allow reuse, this study does not proceed with that benchmark.
+
+## What could go wrong
+
+- The public release may not include grader prompts, in which case the audit cannot separate the rubric from a hidden parser.
+- Two LLM judges can agree with each other and still both be wrong relative to a clinician. This design does not test that.
+- Surface-feature checks can themselves be gamed if the feature list is too narrow.
+- A small public item set can make ranking changes look larger than they are.
+
+## Results
+
+[[TO BE RUN]]
+
+No numbers until the audit has actually been run. Do not fill this section with estimates.
+
+## Limitations
+
+This audit would not say whether a response is clinically safe. It would not validate an LLM judge against clinicians. It would only describe how a public grader behaves on public items. Clinician review is future work with collaborators who have that training, not part of this scaffold.

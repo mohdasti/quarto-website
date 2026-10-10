@@ -19,24 +19,26 @@ website:
   google-analytics:
     tracking-id: "G-5EPCPLZLYN"
     anonymize-ip: true
-  description: "PhD Candidate in Cognitive Neuroscience at UC Riverside. Human Factors researcher using psychophysics, pupillometry, and Bayesian modeling to study performance under pressure. Seeking roles in Human Factors, UX Research, and Research Science."
+  description: "Research Scientist at thebridge and PhD Candidate at UC Riverside. I design experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling."
   favicon: "/images/profile.jpg"
   open-graph:
-    title: "Mohammad Dastgheib | Human Factors & UX Researcher"
-    description: "PhD Candidate, UC Riverside. Psychophysics, pupillometry, Bayesian DDM, XR/HCI. Seeking Human Factors, Quant UXR, Research Scientist roles."
+    title: "Mohammad Dastgheib | Measuring what AI systems actually do"
+    description: "Research Scientist at thebridge. Experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling."
     image: "https://mdastgheib.com/images/profile.jpg"
     locale: en_US
   page-navigation: true
   back-to-top-navigation: true
   twitter-card:
     card-style: summary_large_image
-    title: "Mohammad Dastgheib | Human Factors & UX Researcher"
-    description: "PhD Candidate at UC Riverside. Bayesian DDM, pupillometry, XR/HCI. Authorized to work in the U.S. without sponsorship."
+    title: "Mohammad Dastgheib | Measuring what AI systems actually do"
+    description: "Research Scientist at thebridge. Experiments, rubrics and benchmarks for AI model evaluation. Authorized to work in the U.S. without sponsorship."
     image: "https://mdastgheib.com/images/profile.jpg"
     creator: "@MoDastgheib"
   navbar:
     search: true
     right:
+      - text: Evaluation
+        href: evaluation/evaluation.qmd
       - text: Work
         href: portfolio/portfolio.qmd
       - text: Research
@@ -51,7 +53,7 @@ website:
         href: photography.qmd
         
   page-footer:
-    left: "© 2026 Mohammad Dastgheib &nbsp;·&nbsp; Human Factors & Quantitative UX Research"
+    left: "© 2026 Mohammad Dastgheib &nbsp;·&nbsp; AI Model Evaluation · Human Factors · Quantitative UX Research"
     center: |
       <a href="mailto:m.dastgheib@gmail.com" title="Email" aria-label="Email">
         <i class="fas fa-envelope"></i>

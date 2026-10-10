@@ -2,6 +2,7 @@
 title: "Case Study: Auditing the Grader — When 'Prompt Sensitivity' Turned Out to Be a Regex Bug"
 author: "Mohammad Dastgheib"
 date: "2026-09-27"
+order: 1
 format:
   html:
     toc: true
@@ -50,7 +51,7 @@ methodologies: ["Experimental Design", "Grader Auditing", "Clustered Bootstrappi
 </style>
 <div class="project-snapshot-card">
   <div class="ps-item"><span class="ps-label">Role</span><span class="ps-value">Independent portfolio study — design through adjudication</span></div>
-  <div class="ps-item"><span class="ps-label">Methods</span><span class="ps-value">Fully-crossed experiment, regex grader audit, task-clustered bootstrap, difference-of-differences</span></div>
+  <div class="ps-item"><span class="ps-label">Methods</span><span class="ps-value">Fully-crossed experiment on Qwen 2.5 1.5B Instruct and Llama 3.2 1B Instruct. The grader was a rule-based regex, not an LLM and not a human.</span></div>
   <div class="ps-item"><span class="ps-label">Stack</span><span class="ps-value">Python, llama-cpp-python, quantized GGUF checkpoints, NumPy</span></div>
   <div class="ps-item"><span class="ps-label">Output</span><span class="ps-value">Essay · Adjudication transcripts · Grader audit</span></div>
 </div>

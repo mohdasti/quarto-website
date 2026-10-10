@@ -1,5 +1,6 @@
 ---
 title: "CV"
+description: "Résumé and CV. Research Scientist working on AI model evaluation, with training in human factors, psychophysics, and Bayesian modeling."
 format:
   html:
     toc: false
