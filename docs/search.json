@@ -308,130 +308,81 @@
     "text": "Full Text\nView Full Text"
   },
   {
-    "objectID": "publications/publication5/index.html",
-    "href": "publications/publication5/index.html",
-    "title": "The Differential Effect of Physical Effort within Perceptual and Visual Memory Domains: Insights from Psychometric Function Analysis",
+    "objectID": "publications/preprints/dastgheib-2026-midas-touch-xr.html",
+    "href": "publications/preprints/dastgheib-2026-midas-touch-xr.html",
+    "title": "The Midas Touch in Gaze vs. Hand Pointing: Modality-Specific Failure Modes and Implications for XR Interfaces",
     "section": "",
-    "text": "This poster presents the differential effect of physical effort within perceptual and visual memory domains, using insights from psychometric function analysis."
+    "text": "NoteAbstract\n\n\n\n\n\nExtended Reality (XR) interfaces impose both ergonomic and cognitive demands, yet current systems often force a binary choice between hand-based input, which can produce fatigue, and gaze-based input, which is vulnerable to the Midas Touch problem and precision limitations. We introduce the xr-adaptive-modality-2025 platform, a web-based open-source framework for studying whether modality-specific adaptive interventions can improve XR-relevant pointing performance and reduce workload relative to static unimodal interaction. The platform combines physiologically informed gaze simulation, an ISO 9241-9 multidirectional tapping task, and two modality-specific adaptive interventions: gaze declutter and hand target-width inflation. We evaluated the system in a 2 x 2 x 2 within-subjects design manipulating Modality (Hand vs. Gaze), UI Mode (Static vs. Adaptive), and Pressure (Yes vs. No). Results from N=69 participants show that hand yielded higher throughput than gaze (5.17 vs. 4.73 bits/s), lower error (1.8% vs. 19.1%), and lower NASA-TLX workload. Crucially, error profiles differed sharply by modality: gaze errors were predominantly slips (99.2%), whereas hand errors were predominantly misses (95.7%), consistent with the Midas Touch account. Of the two adaptive interventions, only gaze declutter executed in this dataset; it modestly reduced timeouts but not slips. Hand width inflation was not evaluable due to a UI integration bug. These findings reveal modality-specific failure modes with direct implications for adaptive policy design, and establish the platform as a reproducible infrastructure for future studies.\n\n\n\nView on arXiv DOI\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "publications/publication5/index.html#abstract",
-    "href": "publications/publication5/index.html#abstract",
-    "title": "The Differential Effect of Physical Effort within Perceptual and Visual Memory Domains: Insights from Psychometric Function Analysis",
+    "objectID": "publications/peer-reviewed/dastgheib-2022-neurobio-reviews.html",
+    "href": "publications/peer-reviewed/dastgheib-2022-neurobio-reviews.html",
+    "title": "Is the role of sleep in memory consolidation overrated?",
     "section": "",
-    "text": "This poster presents the differential effect of physical effort within perceptual and visual memory domains, using insights from psychometric function analysis."
+    "text": "NoteAbstract\n\n\n\n\n\nSubstantial empirical evidence suggests that sleep benefits the consolidation and reorganization of learned information. Consequently, the concept of “sleep-dependent memory consolidation” is now widely accepted by the scientific community, in addition to influencing public perceptions regarding the functions of sleep. There are, however, numerous studies that have presented findings inconsistent with the sleep-memory hypothesis. Here, we challenge the notion of “sleep-dependency” by summarizing evidence for effective memory consolidation independent of sleep. Plasticity mechanisms thought to mediate or facilitate consolidation during sleep (e.g., neuronal replay, reactivation, slow oscillations, neurochemical milieu) also operate during non-sleep states, particularly quiet wakefulness, thus allowing for the stabilization of new memories. We propose that it is not sleep per se, but the engagement of plasticity mechanisms, active during both sleep and (at least some) waking states, that constitutes the critical factor determining memory formation. Thus, rather than playing a “critical” role, sleep falls along a continuum of behavioral states that vary in their effectiveness to support memory consolidation at the neural and behavioral level.\n\n\n\nView Publication (DOI) Download PDF\n\n\n\n\n\n\nTipMedia Coverage\n\n\n\nCuriosity Daily Podcast (Discovery) Episode: Daydream Brain, Power of a Laugh, Caffeine & Soccer Original release: Jan 25, 2024 · Re-release: Dec 19, 2024\n\n\nListen on Acast\n\nThe Boston Globe: Five facts about sleep everyone should know\nThe Harvard Gazette: Researchers one step closer to understanding daydreams\n\n\n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "publications/publication5/index.html#details",
-    "href": "publications/publication5/index.html#details",
-    "title": "The Differential Effect of Physical Effort within Perceptual and Visual Memory Domains: Insights from Psychometric Function Analysis",
-    "section": "Details",
-    "text": "Details\n\nConference: Psychonomic Society Annual Meeting\nDate: 2024\nAuthors: Dastgheib, M., Bennett, I., Seitz, A."
-  },
-  {
-    "objectID": "publications/index.html",
-    "href": "publications/index.html",
-    "title": "Publications & Presentations",
-    "section": "",
-    "text": "Neuroscience & Biobehavioral Reviews, Volume 140.\n\n\n\n\n\nAugust 2022\n\n\nDastgheib, M., Kulanayagam, A., & Dringenberg, H. C.\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "publications/index.html#peer-reviewed-articles",
-    "href": "publications/index.html#peer-reviewed-articles",
-    "title": "Publications & Presentations",
-    "section": "",
-    "text": "Neuroscience & Biobehavioral Reviews, Volume 140.\n\n\n\n\n\nAugust 2022\n\n\nDastgheib, M., Kulanayagam, A., & Dringenberg, H. C.\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "publications/index.html#preprints",
-    "href": "publications/index.html#preprints",
-    "title": "Publications & Presentations",
-    "section": "Preprints",
-    "text": "Preprints\n\n\n\n\n\n\n\n\n\n\nThe Midas Touch in Gaze vs. Hand Pointing: Modality-Specific Failure Modes and Implications for XR Interfaces\n\n\narXiv preprint, cs.HC (2026). arXiv:2603.15991\n\n\n\n\n\nMarch 2026\n\n\nDastgheib, M., & Pourmahdian, F.\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "publications/index.html#manuscripts-in-progress",
-    "href": "publications/index.html#manuscripts-in-progress",
-    "title": "Publications & Presentations",
-    "section": "Manuscripts in Progress",
-    "text": "Manuscripts in Progress\n\nUnder Review\n\n\nDastgheib, M., Sun, A., Yaghoubi, K., Chen, X., Peters, M., Zhang, W., Bennett, I., Seitz, A. Effects of Concurrent Task Difficulty and Physical Effort on Memory and Perceptual Performance and Pupil Response in Younger Adults.\n\n\n\n\nIn Preparation\n\n\nDastgheib, M., Sun, A., Maniscalco, B., Peters, M., Seitz, A. Analysis of metacognitive efficiency in younger and older adults in auditory and visual perceptual task.\nDastgheib, M., Bennett, I., Seitz, A. Physical Effort Selectively Impairs Evidence Accumulation Without Altering Response Caution in Older Adults: A Diffusion Model Analysis.\nDastgheib, M. Can Grip-Force Dynamics Track Perceptual Strain? A Trial-Level Spectral Analysis in Older Adults."
-  },
-  {
-    "objectID": "publications/index.html#dissertations-theses",
-    "href": "publications/index.html#dissertations-theses",
-    "title": "Publications & Presentations",
-    "section": "Dissertations & Theses",
-    "text": "Dissertations & Theses\n\n\nDoctoral Dissertation (In Progress): A Mechanistic Investigation of Physical-Cognitive Effort Interactions and Their Modulation by Aging. University of California, Riverside.\nMaster’s Thesis: The Effects of Self-Guided Meditation and Napping on Memory Consolidation in Humans. Queen’s University. View on OSF"
-  },
-  {
-    "objectID": "publications/index.html#conference-presentations-published-abstracts",
-    "href": "publications/index.html#conference-presentations-published-abstracts",
-    "title": "Publications & Presentations",
-    "section": "Conference Presentations & Published Abstracts",
-    "text": "Conference Presentations & Published Abstracts\n\n\nInternational Presentations\n\n\nSun, A., Dastgheib, M., Maniscalco, B., Peters, M., Zhang, W., Seitz, A. (2025, June). Selective Modulation of Auditory Perception and Metacognition by Hand Grip-Based Arousal in Older Adults. Talk at the Metacognition, Aging and Perception Symposium (MAPS), Rovereto, Italy.\nGhaffari, A., Langley, J., Dastgheib, M., Chen, X., Bennett, I., Hu, X. (2025, May). Functional MRI Connectome Fingerprinting in Older Adults. Talk at the IEEE International Symposium on Biomedical Imaging (ISBI), Houston, TX.\nDastgheib, M., Bennett, I., Seitz, A. (2024, November). The Differential Effect of Physical Effort within Perceptual and Visual Memory Domains: Insights from Psychometric Function Analysis. Poster at the 65th Annual Meeting of the Psychonomic Society, New York City, NY.\nDastgheib, M., Yaghoubi, K., Kobaissi, H., Alba, J., Bennett, I., Seitz, A. (2023, August). The Effect of Physical Effort on Perception and Visual Memory. Poster at the International Conference on Learning and Memory, Huntington Beach, CA.\nDastgheib, M., Legro L., Stewart M., Dringenberg H. (2019, June). The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation. Poster at the Canadian Society for Brain, Behaviour, & Cognitive Sciences (CSBBCS), Waterloo, ON.\n\n\n\n\nPublished Abstracts\n\n\nSarwar, S., Shafiee, M., Dastgheib, M., Hajighadimi, S., Ghafarian, H., Rokni, H. (2020). Current Diagnostic Approaches to Patients with Hypernatremia at University Health Network Hospitals. Canadian Journal of Anesthesia, 67(S1), 1–162. DOI\n\n\n\n\nIntramural Presentations\n\n\nSarwar, S., Shafiee, M., Dastgheib, M., et al. (2019). Current Diagnostic Approaches to Patients with Hypernatremia at University Health Network Hospitals. Critical Care Canada Forum (CCCF), Toronto, ON.\nDastgheib, M., Legro L., Stewart M., Dringenberg H. (2018). The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation. Southern Ontario Neuroscience Association (SONA), Guelph, ON.\nDastgheib, M. (2017). Are Older Adults’ Attitudes about Aging Influenced by a Psychoeducational Program? Psychology Undergraduate Thesis Poster Day, York University, Toronto, ON."
-  },
-  {
-    "objectID": "publications/publication8/index.html",
-    "href": "publications/publication8/index.html",
+    "objectID": "publications/publication7/index.html",
+    "href": "publications/publication7/index.html",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "",
-    "text": "This poster presents the effects of self-guided meditation and napping on both non-declarative and declarative memory consolidation. The study examines the impact of these interventions on memory performance and discusses the underlying mechanisms."
+    "text": "This conference presentation explores the effects of self-guided meditation and napping on both non-declarative and declarative memory consolidation. The study examines the impact of these interventions on memory performance and discusses the underlying mechanisms."
   },
   {
-    "objectID": "publications/publication8/index.html#abstract",
-    "href": "publications/publication8/index.html#abstract",
+    "objectID": "publications/publication7/index.html#abstract",
+    "href": "publications/publication7/index.html#abstract",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "",
-    "text": "This poster presents the effects of self-guided meditation and napping on both non-declarative and declarative memory consolidation. The study examines the impact of these interventions on memory performance and discusses the underlying mechanisms."
+    "text": "This conference presentation explores the effects of self-guided meditation and napping on both non-declarative and declarative memory consolidation. The study examines the impact of these interventions on memory performance and discusses the underlying mechanisms."
   },
   {
-    "objectID": "publications/publication8/index.html#details",
-    "href": "publications/publication8/index.html#details",
+    "objectID": "publications/publication7/index.html#details",
+    "href": "publications/publication7/index.html#details",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "Details",
-    "text": "Details\n\nConference: Southern Ontario Neuroscience Association (SONA) conference\nLocation: Guelph, ON\nDate: 2018\nAuthors: Mohammad Dastgheib, Legro L., Stewart M., Hans C. Dringenberg"
+    "text": "Details\n\nConference: Canadian Society for Brain, Behaviour, & Cognitive Sciences meeting\nLocation: Waterloo, ON\nDate: 2019\nAuthors: Mohammad Dastgheib, Legro L., Stewart M., Hans C. Dringenberg"
   },
   {
-    "objectID": "publications/publication8/index.html#keywords",
-    "href": "publications/publication8/index.html#keywords",
+    "objectID": "publications/publication7/index.html#keywords",
+    "href": "publications/publication7/index.html#keywords",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "Keywords",
     "text": "Keywords\n\nMemory Consolidation\nSelf-Guided Meditation\nNapping\nCognitive Neuroscience"
   },
   {
-    "objectID": "publications/publication8/index.html#citation",
-    "href": "publications/publication8/index.html#citation",
+    "objectID": "publications/publication7/index.html#citation",
+    "href": "publications/publication7/index.html#citation",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "Citation",
-    "text": "Citation\nDastgheib, M., Legro L., Stewart M., & Dringenberg, H. C. (2018). The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation. Presented at the Southern Ontario Neuroscience Association (SONA) conference, Guelph, ON."
+    "text": "Citation\nDastgheib, M., Legro L., Stewart M., & Dringenberg, H. C. (2019). The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation. Presented at the Canadian Society for Brain, Behaviour, & Cognitive Sciences meeting, Waterloo, ON."
   },
   {
-    "objectID": "publications/publication1/index.html",
-    "href": "publications/publication1/index.html",
-    "title": "The Effect of Physical Effort on Perception and Visual Memory: A Pupillometric Analysis",
+    "objectID": "publications/publication6/index.html",
+    "href": "publications/publication6/index.html",
+    "title": "The Effect of Physical Effort on Perception and Visual Memory",
     "section": "",
-    "text": "This study investigates the effect of physical effort on perception and visual memory using pupillometry. We designed and implemented psychophysical experiments to analyze the impact of physical exertion on visual perception and memory consolidation."
+    "text": "This poster investigates the effect of physical effort on perception and visual memory using pupillometry."
   },
   {
-    "objectID": "publications/publication1/index.html#abstract",
-    "href": "publications/publication1/index.html#abstract",
-    "title": "The Effect of Physical Effort on Perception and Visual Memory: A Pupillometric Analysis",
+    "objectID": "publications/publication6/index.html#abstract",
+    "href": "publications/publication6/index.html#abstract",
+    "title": "The Effect of Physical Effort on Perception and Visual Memory",
     "section": "",
-    "text": "This study investigates the effect of physical effort on perception and visual memory using pupillometry. We designed and implemented psychophysical experiments to analyze the impact of physical exertion on visual perception and memory consolidation."
+    "text": "This poster investigates the effect of physical effort on perception and visual memory using pupillometry."
   },
   {
-    "objectID": "publications/publication1/index.html#details",
-    "href": "publications/publication1/index.html#details",
-    "title": "The Effect of Physical Effort on Perception and Visual Memory: A Pupillometric Analysis",
+    "objectID": "publications/publication6/index.html#details",
+    "href": "publications/publication6/index.html#details",
+    "title": "The Effect of Physical Effort on Perception and Visual Memory",
     "section": "Details",
-    "text": "Details\n\nJournal: Manuscript in preparation\nAuthors: Mohammad Dastgheib, et al.\nDate: TBD"
+    "text": "Details\n\nConference: International Conference on Learning and Memory\nDate: 2023\nAuthors: Dastgheib, M., Yaghoubi, K., Kobaissi, H., Alba, J., Bennett, I., Seitz, A."
   },
   {
-    "objectID": "photography.html",
-    "href": "photography.html",
-    "title": "Beyond the Lab: Photography",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Measuring what AI systems actually do",
     "section": "",
-    "text": "When I’m away from eye-trackers and computational models, I’m usually chasing light for fun, not for a portfolio. I shoot 35mm on a Ricoh KR-5 Super II, often with years-old film that surprises me in the wash. More photographs are on my Flickr.\n\n\n  \n    \n      \n      Close\n    \n    \n  \n  \n    \n      \n    \n    \n      \n    \n    \n      \n    \n  \n  \n\n\n\n  35mm Film\n  Click any image to open the in-page viewer. Arrow keys and side buttons browse within each section.\n\n\n\n  \n    \n      \n        \n      \n    \n    \n      Frame 01\n      Nathan Philips in Winter\n      \n        Toronto, ON\n      \n      I think it was winter 2014. I went to downtown and tried ice-skating for the first time with my family.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 02\n      Last day in my hometwon\n      \n        Darrous, Tehran\n      \n      We were packing to migrate to Canada for good. I took this photo from my balcony.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 03\n      Amir Kabir Statue\n      \n        Gheytarieh Park, Tehran\n      \n      I was experimenting with expired film. We frequently went to this park when I was a kid.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 04\n      Canadian Snowbird\n      \n        St Pete Beach, FL\n      \n      My first experience being a Canadian Snowbird! Loved the 2-week break from the harsh winter of Toronto.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 05\n      Night Pool\n      \n        Riverside, CA\n      \n      Tungsten-balanced stock under mixed lighting. The halation around practical lights is exactly why I reach for Cinestill after dark.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 06\n      Craftsman Porch\n      \n        Pasadena, CA\n      \n      Soft domestic light through a screened porch, with consumer film stock doing more than it has any right to in open shade.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 07\n      Coastal Fog\n      \n        Malibu, CA\n      \n      Expired Ektar shifted the blues toward teal on a marine layer morning where the color cast felt more honest than correction would have.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 08\n      Harbor Light\n      \n        Newport Beach, CA\n      \n      Fine-grain daylight stock for a scene that didn't need drama, just accurate skin tones on the pier and a clean horizon line.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 09\n      Balboa Park\n      \n        San Diego, CA\n      \n      Spanish-revival architecture reduced to tonal planes. The midday sun was so harsh that composition mattered more than exposure latitude.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 10\n      Alpine Lake\n      \n        Big Bear Lake, CA\n      \n      A weekend escape from the lab: cooler air, longer shadows, and a cheap roll of Superia that punched above its price in mountain light.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 11\n      Last Light\n      \n        Los Angeles, CA\n      \n      Twenty-year-old film stock at golden hour. The colors drifted magenta and amber in ways no LUT could replicate convincingly.\n    \n  \n\n\n\n\n\n\n  \n  mohdasti on Flickr\n  \n\n\n\n\n\n Back to top"
+    "text": "Research Scientist at thebridge\n      Measuring what AI systems actually do\n      I design experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling.\n      \n        View portfolio \n        Download Résumé \n        Download CV \n      \n      \n        \n        \n        \n        \n        \n      \n    \n    \n      \n    \n  \n\n\n\n  \n    01 / Work5Selected case studies\n    02 / Evidence2Published works + active manuscripts\n    03 / TrainingPhDCognitive neuroscience, UC Riverside\n    04 / Off-hours35mmAnalog photography\n  \n\n\n\n  \n    \n      Industry experienceResearch on how people and systems decide together\n      Current work on how humans and AI agents deliberate and decide together, with earlier experience supporting research operations behind surgical-safety technology.\n    \n    \n    \n      \n        \n      \n      \n        Research Scientist\n        thebridge Inc. · San Francisco, CA · Sep 2026 – Present\n        \n          Design measurement frameworks for scoring the quality of group deliberation from conversation transcripts: construct definitions, behaviorally anchored rating scales, and explicit rules for when an item cannot be assessed.\n          Plan validation of human raters and LLM judges: reliability on ordinal ratings, human versus model agreement, and tests of whether an automated judge can stand in for a human annotator.\n          Treat preprocessing as a source of measurement error: how splitting a conversation into units changes scores, tested with sensitivity analyses rather than assumed away.\n          Build composite metrics with stated value choices and robustness checks across reasonable alternative specifications.\n          Write implementation specs and automated sanity checks so evaluation pipelines can be audited.\n        \n      \n    \n    \n      \n        \n      \n      \n        Research Assistant I\n        Surgical Safety Technologies · Toronto, ON · 2021\n        \n          Supported instance-segmentation workflows for surgical tool detection and tracking.\n          Evaluated annotation quality across analyst teams using inter-rater reliability (κ and ICC).\n          Synthesized ML-for-surgical-safety research to support internal research operations.\n        \n      \n    \n  \n\n\n\n  \n    \n      EducationTraining across neuroscience and psychology\n      A research foundation spanning perception, cognition, quantitative methods, and human behavior.\n    \n    Neurotree profile (academic genealogy)\n    \n      \n        \n          \n        \n        PhD, Psychology & Cognitive NeuroscienceUC Riverside · Expected 2026\n      \n      \n        \n          \n        \n        MSc, PsychologyQueen's University · 2020\n      \n      \n        \n          \n        \n        Hon. BSc, Biological Sciences & PsychologyYork University · 2017\n      \n    \n  \n\n\n\n  \n    \n      Selected workResearch that changes what a system does\n      Evaluation comes first. Each case study shows the question, method, tradeoff, and product implication, not just the final artifact.\n    \n    \n      \n        \n        01 · Model evaluation / grader audit\n        Audit the grader before trusting the effect\n        An apparent prompt-sensitivity gap was the regex, not the models.\n        Qwen 2.5 1.5B Instruct and Llama 3.2 1B Instruct wrote the answers. A rule-based regex graded them, not an LLM and not a person. The gap moved with the prompt wording until the audit showed the grader was scoring format, not arithmetic.\n        Grader auditExperiment designMeasurement\n      \n      \n        \n        02 · XR interaction / remote testbed\n        Why gaze produced more selection errors\n        99.2% of gaze errors were slips; hand input reached 5.15 bits/s.\n        Built a remote testbed, compared hand and simulated gaze with Fitts' law and NASA-TLX, then modeled failure dynamics with a Bayesian LBA. The gaze condition was simulated, not evaluated in a headset.\n        Experiment designBayesian LBAReact / TypeScript\n      \n      \n        \n        03 · Human factors / proof of concept\n        Designing alerts around cognitive risk\n        Targeted ≤0.6 alerts/min with calibrated state probabilities.\n        Prototyped a training dashboard that turns pupil, HRV, and grip features into instructional thresholds. All validation used synthetic sessions; clinical effectiveness remains untested.\n        Human factorsCalibrationXGBoostR Shiny\n      \n      \n        \n        04 · Research roadmap / in progress\n        Locating the failure point in dual-task performance\n        Separating evidence quality, response caution, and motor strain.\n        A staged dissertation program connecting psychophysics, pupillometry, drift-diffusion modeling, and grip-force signals. Industry applications shown in the case study are concepts, not deployed systems.\n        PsychophysicsPupillometryDrift diffusion\n      \n      \n        \n        05 · Foundational research / NSERC\n        Testing whether brief meditation changes memory\n        60+ participants across behavioral and EEG measures.\n        Led a master's thesis from study design through analysis. The findings come from a controlled research sample and should not be read as a general product-effectiveness claim.\n        Mixed methodsEEGMemory\n      \n    \n    All case studies \n  \n\n\n\n  \n    \n      Technical toolkitMethods selected for the decision\n      I work across evaluation, measurement, inference, and implementation so the research question survives contact with the product.\n    \n    \n      01 / EvaluationTest the claimBehaviorally anchored rubricsHuman rater reliability (κ, ICC)Grader and pipeline auditsRobustness across specificationsHuman × human and human × agent studiesLLM-judge validation, in progress\n      02 / QuantitativeModel behaviorPsychophysics & signal detectionBayesian DDM / LBAMixed-effects modelsML, calibration & SHAP\n      03 / PhysiologicalMeasure latent statePupillometry & eye trackingGrip-force & tremor analysisEEG & psychophysiologyArtifact control & QC\n      04 / ImplementationMake it testableReact / TypeScript systemsR Shiny dashboardsPython, R, PyMC & StanReproducible workflows\n    \n  \n\n\n\n  \n    Start a conversationNeed evaluation results you can defend?\n    I am open to Research Scientist (Model Evaluation), AI Evaluation / Benchmarking, Human Evaluation Research, Quantitative UXR, and Human Factors roles. Authorized to work in the U.S. without sponsorship.\n      Email meDownload RésuméDownload CV\n    \n  \n\n\n\n\n Back to top"
   },
   {
     "objectID": "research/index.html",
@@ -476,81 +427,137 @@
     "text": "Adjacent: gaze vs. hand pointing in XR\nA separate, open-source line of work asks the dissertation’s question in a new place: when a pointing task gets hard, where does the cost show up, and does it differ by input channel? Using a web-based ISO 9241-9 target-acquisition task with a physiologically-grounded gaze simulation (not eye-tracking hardware), it compares hand and gaze selection under adaptive vs. static UI and time pressure.\nThe signature result is a clean dissociation: the two modalities fail in opposite ways. Gaze errors are almost all slips (99.2%), or accidental activations from looking rather than intending, while hand errors are almost all misses (95.7%). That is the Midas Touch problem made measurable: gaze couples looking to see with looking to select. Modeling the verification phase with a hierarchical Bayesian LBA places gaze’s extra cost in the same kind of spot where the dissertation localizes effort: one stage of the decision, the commit step of deciding a look is a choice, rather than the movement itself.\nTakeaway: Gaze fails by acting when you were only looking; hand fails by missing. Adaptive XR should target each modality's own failure mode rather than adapt generically.\n\n  \n    \n  \n  What to look at: Nearly all gaze errors are slips (selected while just looking); nearly all hand errors are misses (aimed but didn't land). One picture, two failure modes.\n\nThe full treatment, including the remote testbed, spatial error maps, LBA parameter model, and an honest teardown of which adaptive policy actually executed, lives in the case study →. In brief, only one of two adaptive policies ran: gaze declutter trimmed timeouts, not slips. The telemetry also caught that hand target-inflation never executed. That is an instrumentation win, not a result. This line supports HCI and human-factors breadth; the dissertation remains the primary training identity."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Measuring what AI systems actually do",
+    "objectID": "photography.html",
+    "href": "photography.html",
+    "title": "Beyond the Lab: Photography",
     "section": "",
-    "text": "Research Scientist at thebridge\n      Measuring what AI systems actually do\n      I design experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling.\n      \n        View portfolio \n        Download Résumé \n        Download CV \n      \n      \n        \n        \n        \n        \n        \n      \n    \n    \n      \n    \n  \n\n\n\n  \n    01 / Work5Selected case studies\n    02 / Evidence2Published works + active manuscripts\n    03 / TrainingPhDCognitive neuroscience, UC Riverside\n    04 / Off-hours35mmAnalog photography\n  \n\n\n\n  \n    \n      Industry experienceResearch on how people and systems decide together\n      Current work on how humans and AI agents deliberate and decide together, with earlier experience supporting research operations behind surgical-safety technology.\n    \n    \n    \n      \n        \n      \n      \n        Research Scientist\n        thebridge Inc. · San Francisco, CA · Sep 2026 – Present\n        \n          Design measurement frameworks for scoring the quality of group deliberation from conversation transcripts: construct definitions, behaviorally anchored rating scales, and explicit rules for when an item cannot be assessed.\n          Plan validation of human raters and LLM judges: reliability on ordinal ratings, human versus model agreement, and tests of whether an automated judge can stand in for a human annotator.\n          Treat preprocessing as a source of measurement error: how splitting a conversation into units changes scores, tested with sensitivity analyses rather than assumed away.\n          Build composite metrics with stated value choices and robustness checks across reasonable alternative specifications.\n          Write implementation specs and automated sanity checks so evaluation pipelines can be audited.\n        \n      \n    \n    \n      \n        \n      \n      \n        Research Assistant I\n        Surgical Safety Technologies · Toronto, ON · 2021\n        \n          Supported instance-segmentation workflows for surgical tool detection and tracking.\n          Evaluated annotation quality across analyst teams using inter-rater reliability (κ and ICC).\n          Synthesized ML-for-surgical-safety research to support internal research operations.\n        \n      \n    \n  \n\n\n\n  \n    \n      EducationTraining across neuroscience and psychology\n      A research foundation spanning perception, cognition, quantitative methods, and human behavior.\n    \n    Neurotree profile (academic genealogy)\n    \n      \n        \n          \n        \n        PhD, Psychology & Cognitive NeuroscienceUC Riverside · Expected 2026\n      \n      \n        \n          \n        \n        MSc, PsychologyQueen's University · 2020\n      \n      \n        \n          \n        \n        Hon. BSc, Biological Sciences & PsychologyYork University · 2017\n      \n    \n  \n\n\n\n  \n    \n      Selected workResearch that changes what a system does\n      Evaluation comes first. Each case study shows the question, method, tradeoff, and product implication, not just the final artifact.\n    \n    \n      \n        \n        01 · Model evaluation / grader audit\n        Audit the grader before trusting the effect\n        An apparent prompt-sensitivity gap was the regex, not the models.\n        Qwen 2.5 1.5B Instruct and Llama 3.2 1B Instruct wrote the answers. A rule-based regex graded them, not an LLM and not a person. The gap moved with the prompt wording until the audit showed the grader was scoring format, not arithmetic.\n        Grader auditExperiment designMeasurement\n      \n      \n        \n        02 · XR interaction / remote testbed\n        Why gaze produced more selection errors\n        99.2% of gaze errors were slips; hand input reached 5.15 bits/s.\n        Built a remote testbed, compared hand and simulated gaze with Fitts' law and NASA-TLX, then modeled failure dynamics with a Bayesian LBA. The gaze condition was simulated, not evaluated in a headset.\n        Experiment designBayesian LBAReact / TypeScript\n      \n      \n        \n        03 · Human factors / proof of concept\n        Designing alerts around cognitive risk\n        Targeted ≤0.6 alerts/min with calibrated state probabilities.\n        Prototyped a training dashboard that turns pupil, HRV, and grip features into instructional thresholds. All validation used synthetic sessions; clinical effectiveness remains untested.\n        Human factorsCalibrationXGBoostR Shiny\n      \n      \n        \n        04 · Research roadmap / in progress\n        Locating the failure point in dual-task performance\n        Separating evidence quality, response caution, and motor strain.\n        A staged dissertation program connecting psychophysics, pupillometry, drift-diffusion modeling, and grip-force signals. Industry applications shown in the case study are concepts, not deployed systems.\n        PsychophysicsPupillometryDrift diffusion\n      \n      \n        \n        05 · Foundational research / NSERC\n        Testing whether brief meditation changes memory\n        60+ participants across behavioral and EEG measures.\n        Led a master's thesis from study design through analysis. The findings come from a controlled research sample and should not be read as a general product-effectiveness claim.\n        Mixed methodsEEGMemory\n      \n    \n    All case studies \n  \n\n\n\n  \n    \n      Technical toolkitMethods selected for the decision\n      I work across evaluation, measurement, inference, and implementation so the research question survives contact with the product.\n    \n    \n      01 / EvaluationTest the claimBehaviorally anchored rubricsHuman rater reliability (κ, ICC)Grader and pipeline auditsRobustness across specificationsHuman × human and human × agent studiesLLM-judge validation, in progress\n      02 / QuantitativeModel behaviorPsychophysics & signal detectionBayesian DDM / LBAMixed-effects modelsML, calibration & SHAP\n      03 / PhysiologicalMeasure latent statePupillometry & eye trackingGrip-force & tremor analysisEEG & psychophysiologyArtifact control & QC\n      04 / ImplementationMake it testableReact / TypeScript systemsR Shiny dashboardsPython, R, PyMC & StanReproducible workflows\n    \n  \n\n\n\n  \n    Start a conversationNeed evaluation results you can defend?\n    I am open to Research Scientist (Model Evaluation), AI Evaluation / Benchmarking, Human Evaluation Research, Quantitative UXR, and Human Factors roles. Authorized to work in the U.S. without sponsorship.\n      Email meDownload RésuméDownload CV\n    \n  \n\n\n\n\n Back to top"
+    "text": "When I’m away from eye-trackers and computational models, I’m usually chasing light for fun, not for a portfolio. I shoot 35mm on a Ricoh KR-5 Super II, often with years-old film that surprises me in the wash. More photographs are on my Flickr.\n\n\n  \n    \n      \n      Close\n    \n    \n  \n  \n    \n      \n    \n    \n      \n    \n    \n      \n    \n  \n  \n\n\n\n  35mm Film\n  Click any image to open the in-page viewer. Arrow keys and side buttons browse within each section.\n\n\n\n  \n    \n      \n        \n      \n    \n    \n      Frame 01\n      Nathan Philips in Winter\n      \n        Toronto, ON\n      \n      I think it was winter 2014. I went to downtown and tried ice-skating for the first time with my family.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 02\n      Last day in my hometwon\n      \n        Darrous, Tehran\n      \n      We were packing to migrate to Canada for good. I took this photo from my balcony.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 03\n      Amir Kabir Statue\n      \n        Gheytarieh Park, Tehran\n      \n      I was experimenting with expired film. We frequently went to this park when I was a kid.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 04\n      Canadian Snowbird\n      \n        St Pete Beach, FL\n      \n      My first experience being a Canadian Snowbird! Loved the 2-week break from the harsh winter of Toronto.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 05\n      Night Pool\n      \n        Riverside, CA\n      \n      Tungsten-balanced stock under mixed lighting. The halation around practical lights is exactly why I reach for Cinestill after dark.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 06\n      Craftsman Porch\n      \n        Pasadena, CA\n      \n      Soft domestic light through a screened porch, with consumer film stock doing more than it has any right to in open shade.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 07\n      Coastal Fog\n      \n        Malibu, CA\n      \n      Expired Ektar shifted the blues toward teal on a marine layer morning where the color cast felt more honest than correction would have.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 08\n      Harbor Light\n      \n        Newport Beach, CA\n      \n      Fine-grain daylight stock for a scene that didn't need drama, just accurate skin tones on the pier and a clean horizon line.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 09\n      Balboa Park\n      \n        San Diego, CA\n      \n      Spanish-revival architecture reduced to tonal planes. The midday sun was so harsh that composition mattered more than exposure latitude.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 10\n      Alpine Lake\n      \n        Big Bear Lake, CA\n      \n      A weekend escape from the lab: cooler air, longer shadows, and a cheap roll of Superia that punched above its price in mountain light.\n    \n  \n\n  \n    \n      \n        \n      \n    \n    \n      Frame 11\n      Last Light\n      \n        Los Angeles, CA\n      \n      Twenty-year-old film stock at golden hour. The colors drifted magenta and amber in ways no LUT could replicate convincingly.\n    \n  \n\n\n\n\n\n\n  \n  mohdasti on Flickr\n  \n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "publications/publication6/index.html",
-    "href": "publications/publication6/index.html",
-    "title": "The Effect of Physical Effort on Perception and Visual Memory",
+    "objectID": "publications/publication1/index.html",
+    "href": "publications/publication1/index.html",
+    "title": "The Effect of Physical Effort on Perception and Visual Memory: A Pupillometric Analysis",
     "section": "",
-    "text": "This poster investigates the effect of physical effort on perception and visual memory using pupillometry."
+    "text": "This study investigates the effect of physical effort on perception and visual memory using pupillometry. We designed and implemented psychophysical experiments to analyze the impact of physical exertion on visual perception and memory consolidation."
   },
   {
-    "objectID": "publications/publication6/index.html#abstract",
-    "href": "publications/publication6/index.html#abstract",
-    "title": "The Effect of Physical Effort on Perception and Visual Memory",
+    "objectID": "publications/publication1/index.html#abstract",
+    "href": "publications/publication1/index.html#abstract",
+    "title": "The Effect of Physical Effort on Perception and Visual Memory: A Pupillometric Analysis",
     "section": "",
-    "text": "This poster investigates the effect of physical effort on perception and visual memory using pupillometry."
+    "text": "This study investigates the effect of physical effort on perception and visual memory using pupillometry. We designed and implemented psychophysical experiments to analyze the impact of physical exertion on visual perception and memory consolidation."
   },
   {
-    "objectID": "publications/publication6/index.html#details",
-    "href": "publications/publication6/index.html#details",
-    "title": "The Effect of Physical Effort on Perception and Visual Memory",
+    "objectID": "publications/publication1/index.html#details",
+    "href": "publications/publication1/index.html#details",
+    "title": "The Effect of Physical Effort on Perception and Visual Memory: A Pupillometric Analysis",
     "section": "Details",
-    "text": "Details\n\nConference: International Conference on Learning and Memory\nDate: 2023\nAuthors: Dastgheib, M., Yaghoubi, K., Kobaissi, H., Alba, J., Bennett, I., Seitz, A."
+    "text": "Details\n\nJournal: Manuscript in preparation\nAuthors: Mohammad Dastgheib, et al.\nDate: TBD"
   },
   {
-    "objectID": "publications/publication7/index.html",
-    "href": "publications/publication7/index.html",
+    "objectID": "publications/publication8/index.html",
+    "href": "publications/publication8/index.html",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "",
-    "text": "This conference presentation explores the effects of self-guided meditation and napping on both non-declarative and declarative memory consolidation. The study examines the impact of these interventions on memory performance and discusses the underlying mechanisms."
+    "text": "This poster presents the effects of self-guided meditation and napping on both non-declarative and declarative memory consolidation. The study examines the impact of these interventions on memory performance and discusses the underlying mechanisms."
   },
   {
-    "objectID": "publications/publication7/index.html#abstract",
-    "href": "publications/publication7/index.html#abstract",
+    "objectID": "publications/publication8/index.html#abstract",
+    "href": "publications/publication8/index.html#abstract",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "",
-    "text": "This conference presentation explores the effects of self-guided meditation and napping on both non-declarative and declarative memory consolidation. The study examines the impact of these interventions on memory performance and discusses the underlying mechanisms."
+    "text": "This poster presents the effects of self-guided meditation and napping on both non-declarative and declarative memory consolidation. The study examines the impact of these interventions on memory performance and discusses the underlying mechanisms."
   },
   {
-    "objectID": "publications/publication7/index.html#details",
-    "href": "publications/publication7/index.html#details",
+    "objectID": "publications/publication8/index.html#details",
+    "href": "publications/publication8/index.html#details",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "Details",
-    "text": "Details\n\nConference: Canadian Society for Brain, Behaviour, & Cognitive Sciences meeting\nLocation: Waterloo, ON\nDate: 2019\nAuthors: Mohammad Dastgheib, Legro L., Stewart M., Hans C. Dringenberg"
+    "text": "Details\n\nConference: Southern Ontario Neuroscience Association (SONA) conference\nLocation: Guelph, ON\nDate: 2018\nAuthors: Mohammad Dastgheib, Legro L., Stewart M., Hans C. Dringenberg"
   },
   {
-    "objectID": "publications/publication7/index.html#keywords",
-    "href": "publications/publication7/index.html#keywords",
+    "objectID": "publications/publication8/index.html#keywords",
+    "href": "publications/publication8/index.html#keywords",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "Keywords",
     "text": "Keywords\n\nMemory Consolidation\nSelf-Guided Meditation\nNapping\nCognitive Neuroscience"
   },
   {
-    "objectID": "publications/publication7/index.html#citation",
-    "href": "publications/publication7/index.html#citation",
+    "objectID": "publications/publication8/index.html#citation",
+    "href": "publications/publication8/index.html#citation",
     "title": "The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation",
     "section": "Citation",
-    "text": "Citation\nDastgheib, M., Legro L., Stewart M., & Dringenberg, H. C. (2019). The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation. Presented at the Canadian Society for Brain, Behaviour, & Cognitive Sciences meeting, Waterloo, ON."
+    "text": "Citation\nDastgheib, M., Legro L., Stewart M., & Dringenberg, H. C. (2018). The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation. Presented at the Southern Ontario Neuroscience Association (SONA) conference, Guelph, ON."
   },
   {
-    "objectID": "publications/peer-reviewed/dastgheib-2022-neurobio-reviews.html",
-    "href": "publications/peer-reviewed/dastgheib-2022-neurobio-reviews.html",
-    "title": "Is the role of sleep in memory consolidation overrated?",
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Publications & Presentations",
     "section": "",
-    "text": "NoteAbstract\n\n\n\n\n\nSubstantial empirical evidence suggests that sleep benefits the consolidation and reorganization of learned information. Consequently, the concept of “sleep-dependent memory consolidation” is now widely accepted by the scientific community, in addition to influencing public perceptions regarding the functions of sleep. There are, however, numerous studies that have presented findings inconsistent with the sleep-memory hypothesis. Here, we challenge the notion of “sleep-dependency” by summarizing evidence for effective memory consolidation independent of sleep. Plasticity mechanisms thought to mediate or facilitate consolidation during sleep (e.g., neuronal replay, reactivation, slow oscillations, neurochemical milieu) also operate during non-sleep states, particularly quiet wakefulness, thus allowing for the stabilization of new memories. We propose that it is not sleep per se, but the engagement of plasticity mechanisms, active during both sleep and (at least some) waking states, that constitutes the critical factor determining memory formation. Thus, rather than playing a “critical” role, sleep falls along a continuum of behavioral states that vary in their effectiveness to support memory consolidation at the neural and behavioral level.\n\n\n\nView Publication (DOI) Download PDF\n\n\n\n\n\n\nTipMedia Coverage\n\n\n\nCuriosity Daily Podcast (Discovery) Episode: Daydream Brain, Power of a Laugh, Caffeine & Soccer Original release: Jan 25, 2024 · Re-release: Dec 19, 2024\n\n\nListen on Acast\n\nThe Boston Globe: Five facts about sleep everyone should know\nThe Harvard Gazette: Researchers one step closer to understanding daydreams\n\n\n\n\n\n\n\n\n Back to top"
+    "text": "Neuroscience & Biobehavioral Reviews, Volume 140.\n\n\n\n\n\nAugust 2022\n\n\nDastgheib, M., Kulanayagam, A., & Dringenberg, H. C.\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "publications/preprints/dastgheib-2026-midas-touch-xr.html",
-    "href": "publications/preprints/dastgheib-2026-midas-touch-xr.html",
-    "title": "The Midas Touch in Gaze vs. Hand Pointing: Modality-Specific Failure Modes and Implications for XR Interfaces",
+    "objectID": "publications/index.html#peer-reviewed-articles",
+    "href": "publications/index.html#peer-reviewed-articles",
+    "title": "Publications & Presentations",
     "section": "",
-    "text": "NoteAbstract\n\n\n\n\n\nExtended Reality (XR) interfaces impose both ergonomic and cognitive demands, yet current systems often force a binary choice between hand-based input, which can produce fatigue, and gaze-based input, which is vulnerable to the Midas Touch problem and precision limitations. We introduce the xr-adaptive-modality-2025 platform, a web-based open-source framework for studying whether modality-specific adaptive interventions can improve XR-relevant pointing performance and reduce workload relative to static unimodal interaction. The platform combines physiologically informed gaze simulation, an ISO 9241-9 multidirectional tapping task, and two modality-specific adaptive interventions: gaze declutter and hand target-width inflation. We evaluated the system in a 2 x 2 x 2 within-subjects design manipulating Modality (Hand vs. Gaze), UI Mode (Static vs. Adaptive), and Pressure (Yes vs. No). Results from N=69 participants show that hand yielded higher throughput than gaze (5.17 vs. 4.73 bits/s), lower error (1.8% vs. 19.1%), and lower NASA-TLX workload. Crucially, error profiles differed sharply by modality: gaze errors were predominantly slips (99.2%), whereas hand errors were predominantly misses (95.7%), consistent with the Midas Touch account. Of the two adaptive interventions, only gaze declutter executed in this dataset; it modestly reduced timeouts but not slips. Hand width inflation was not evaluable due to a UI integration bug. These findings reveal modality-specific failure modes with direct implications for adaptive policy design, and establish the platform as a reproducible infrastructure for future studies.\n\n\n\nView on arXiv DOI\n\n\n\n\n\n Back to top"
+    "text": "Neuroscience & Biobehavioral Reviews, Volume 140.\n\n\n\n\n\nAugust 2022\n\n\nDastgheib, M., Kulanayagam, A., & Dringenberg, H. C.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications/index.html#preprints",
+    "href": "publications/index.html#preprints",
+    "title": "Publications & Presentations",
+    "section": "Preprints",
+    "text": "Preprints\n\n\n\n\n\n\n\n\n\n\nEffects of Handgrip Effort on Perceptual Judgments and Metacognitive Performance in Older Adults\n\n\nPsyArXiv preprint (2026). 10.31234/osf.io/wjerv_v1\n\n\n\n\n\nOctober 2026\n\n\nSun, A. Y., Dastgheib, M., Hu, X., Bennett, I. J., Zhang, W., Maniscalco, B., Peters, M. A. K., & Seitz, A.\n\n\n\n\n\n\n\n\n\n\n\n\nThe Midas Touch in Gaze vs. Hand Pointing: Modality-Specific Failure Modes and Implications for XR Interfaces\n\n\narXiv preprint, cs.HC (2026). arXiv:2603.15991\n\n\n\n\n\nMarch 2026\n\n\nDastgheib, M., & Pourmahdian, F.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications/index.html#manuscripts-in-progress",
+    "href": "publications/index.html#manuscripts-in-progress",
+    "title": "Publications & Presentations",
+    "section": "Manuscripts in Progress",
+    "text": "Manuscripts in Progress\n\nUnder Review\n\n\nDastgheib, M., Sun, A., Yaghoubi, K., Chen, X., Peters, M., Zhang, W., Bennett, I., Seitz, A. Effects of Concurrent Task Difficulty and Physical Effort on Memory and Perceptual Performance and Pupil Response in Younger Adults.\n\n\n\n\nIn Preparation\n\n\nDastgheib, M., Sun, A., Maniscalco, B., Peters, M., Seitz, A. Analysis of metacognitive efficiency in younger and older adults in auditory and visual perceptual task.\nDastgheib, M., Bennett, I., Seitz, A. Physical Effort Selectively Impairs Evidence Accumulation Without Altering Response Caution in Older Adults: A Diffusion Model Analysis.\nDastgheib, M. Can Grip-Force Dynamics Track Perceptual Strain? A Trial-Level Spectral Analysis in Older Adults."
+  },
+  {
+    "objectID": "publications/index.html#dissertations-theses",
+    "href": "publications/index.html#dissertations-theses",
+    "title": "Publications & Presentations",
+    "section": "Dissertations & Theses",
+    "text": "Dissertations & Theses\n\n\nDoctoral Dissertation (In Progress): A Mechanistic Investigation of Physical-Cognitive Effort Interactions and Their Modulation by Aging. University of California, Riverside.\nMaster’s Thesis: The Effects of Self-Guided Meditation and Napping on Memory Consolidation in Humans. Queen’s University. View on OSF"
+  },
+  {
+    "objectID": "publications/index.html#conference-presentations-published-abstracts",
+    "href": "publications/index.html#conference-presentations-published-abstracts",
+    "title": "Publications & Presentations",
+    "section": "Conference Presentations & Published Abstracts",
+    "text": "Conference Presentations & Published Abstracts\n\n\nInternational Presentations\n\n\nSun, A., Dastgheib, M., Maniscalco, B., Peters, M., Zhang, W., Seitz, A. (2025, June). Selective Modulation of Auditory Perception and Metacognition by Hand Grip-Based Arousal in Older Adults. Talk at the Metacognition, Aging and Perception Symposium (MAPS), Rovereto, Italy.\nGhaffari, A., Langley, J., Dastgheib, M., Chen, X., Bennett, I., Hu, X. (2025, May). Functional MRI Connectome Fingerprinting in Older Adults. Talk at the IEEE International Symposium on Biomedical Imaging (ISBI), Houston, TX.\nDastgheib, M., Bennett, I., Seitz, A. (2024, November). The Differential Effect of Physical Effort within Perceptual and Visual Memory Domains: Insights from Psychometric Function Analysis. Poster at the 65th Annual Meeting of the Psychonomic Society, New York City, NY.\nDastgheib, M., Yaghoubi, K., Kobaissi, H., Alba, J., Bennett, I., Seitz, A. (2023, August). The Effect of Physical Effort on Perception and Visual Memory. Poster at the International Conference on Learning and Memory, Huntington Beach, CA.\nDastgheib, M., Legro L., Stewart M., Dringenberg H. (2019, June). The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation. Poster at the Canadian Society for Brain, Behaviour, & Cognitive Sciences (CSBBCS), Waterloo, ON.\n\n\n\n\nPublished Abstracts\n\n\nSarwar, S., Shafiee, M., Dastgheib, M., Hajighadimi, S., Ghafarian, H., Rokni, H. (2020). Current Diagnostic Approaches to Patients with Hypernatremia at University Health Network Hospitals. Canadian Journal of Anesthesia, 67(S1), 1–162. DOI\n\n\n\n\nIntramural Presentations\n\n\nSarwar, S., Shafiee, M., Dastgheib, M., et al. (2019). Current Diagnostic Approaches to Patients with Hypernatremia at University Health Network Hospitals. Critical Care Canada Forum (CCCF), Toronto, ON.\nDastgheib, M., Legro L., Stewart M., Dringenberg H. (2018). The Effects of Self-guided Meditation and Napping on Non-Declarative and Declarative Memory Consolidation. Southern Ontario Neuroscience Association (SONA), Guelph, ON.\nDastgheib, M. (2017). Are Older Adults’ Attitudes about Aging Influenced by a Psychoeducational Program? Psychology Undergraduate Thesis Poster Day, York University, Toronto, ON."
+  },
+  {
+    "objectID": "publications/publication5/index.html",
+    "href": "publications/publication5/index.html",
+    "title": "The Differential Effect of Physical Effort within Perceptual and Visual Memory Domains: Insights from Psychometric Function Analysis",
+    "section": "",
+    "text": "This poster presents the differential effect of physical effort within perceptual and visual memory domains, using insights from psychometric function analysis."
+  },
+  {
+    "objectID": "publications/publication5/index.html#abstract",
+    "href": "publications/publication5/index.html#abstract",
+    "title": "The Differential Effect of Physical Effort within Perceptual and Visual Memory Domains: Insights from Psychometric Function Analysis",
+    "section": "",
+    "text": "This poster presents the differential effect of physical effort within perceptual and visual memory domains, using insights from psychometric function analysis."
+  },
+  {
+    "objectID": "publications/publication5/index.html#details",
+    "href": "publications/publication5/index.html#details",
+    "title": "The Differential Effect of Physical Effort within Perceptual and Visual Memory Domains: Insights from Psychometric Function Analysis",
+    "section": "Details",
+    "text": "Details\n\nConference: Psychonomic Society Annual Meeting\nDate: 2024\nAuthors: Dastgheib, M., Bennett, I., Seitz, A."
+  },
+  {
+    "objectID": "publications/preprints/sun-2026-handgrip-effort-older-adults.html",
+    "href": "publications/preprints/sun-2026-handgrip-effort-older-adults.html",
+    "title": "Effects of Handgrip Effort on Perceptual Judgments and Metacognitive Performance in Older Adults",
+    "section": "",
+    "text": "NoteAbstract\n\n\n\n\n\nHere we examined how physical-effort induced arousal may have a differential impact on perception and metacognition in older adults. While arousal has been shown to enhance some aspects of perceptual performance in young adults, it can also disrupt metacognitive performance. However, both perceptual and metacognitive functions decline with age, alongside deterioration of neural systems that regulate arousal (e.g., Locus Coeruleus-Norepinephrine; LC-NE). Thus, it is unclear how physical-effort induced arousal influences perceptual performance and metacognitive efficiency in older adults. To test this, we had participants complete two perceptual discrimination tasks (auditory and visual), which involved judging whether two sequential stimuli were the same or different, and subsequently rating their confidence in their same/different response. At the start of each trial, arousal was manipulated by instructing participants to maintain either a low or high hand grip force on a dynamometer. We fit psychometric functions to characterize perceptual performance between grip levels and used the Relative Psychometric Function (RPF) analysis framework to characterize metacognitive ability while controlling for perceptual performance. Across tasks, high grip increased psychometric thresholds, but not psychometric slopes. On the other hand, metacognitive efficiency increased under high grip and was numerically larger in the auditory task, which appeared to be driven by increased error awareness during the easiest stimulus level. Together, these findings suggest that acute arousal can disrupt perceptual performance but enhance metacognitive efficiency in older adults.\n\n\n\nView on PsyArXiv DOI\n\n\n\n\n\n\nTipCitation\n\n\n\nSun, A. Y., Dastgheib, M., Hu, X., Bennett, I. J., Zhang, W., Maniscalco, B., Peters, M. A. K., & Seitz, A. (2026, October 20). Effects of Handgrip Effort on Perceptual Judgments and Metacognitive Performance in Older Adults. PsyArXiv. https://doi.org/10.31234/osf.io/wjerv_v1\n\n\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "publications/publication4/index.html",

@@ -21,6 +21,7 @@ page-layout: full
 format:
   html:
     output-file: index.html
+    css: ../assets/css/publications.css
 ---
 
 ## Peer-Reviewed Articles
