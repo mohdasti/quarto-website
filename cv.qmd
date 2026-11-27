@@ -1,6 +1,6 @@
 ---
 title: "CV"
-description: "Résumé and CV. Research Scientist working on AI model evaluation, with training in human factors, psychophysics, and Bayesian modeling."
+description: "CV. Human Factors Specialist at SPECS, with training in human factors, psychophysics, and Bayesian modeling."
 format:
   html:
     toc: false
@@ -10,4 +10,4 @@ format:
 
 <iframe src="/CV/CV_MDastgheib.pdf" width="100%" height="800" frameborder="0" scrolling="yes"></iframe>
 
-[Download Résumé (PDF)](/CV/Resume_MDastgheib.pdf){.btn .btn-outline-secondary} [Download Full CV (PDF)](/CV/CV_MDastgheib.pdf){.btn .btn-primary}
+[Download CV (PDF)](/CV/CV_MDastgheib.pdf){.btn .btn-primary}

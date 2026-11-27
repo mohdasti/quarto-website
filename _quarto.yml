@@ -7,6 +7,7 @@ project:
     - images/research/**
     - images/thebridge.png
     - images/thebridge-mark.png
+    - images/specs.png
     - outputs/**
     - pdfs/**
     - photography/**
@@ -19,11 +20,11 @@ website:
   google-analytics:
     tracking-id: "G-5EPCPLZLYN"
     anonymize-ip: true
-  description: "Research Scientist at thebridge and PhD Candidate at UC Riverside. I design experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling."
+  description: "Human Factors Specialist at SPECS and PhD Candidate at UC Riverside. I design experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling."
   favicon: "/images/profile.jpg"
   open-graph:
     title: "Mohammad Dastgheib | Measuring what AI systems actually do"
-    description: "Research Scientist at thebridge. Experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling."
+    description: "Human Factors Specialist at SPECS. Experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling."
     image: "https://mdastgheib.com/images/profile.jpg"
     locale: en_US
   page-navigation: true
@@ -31,7 +32,7 @@ website:
   twitter-card:
     card-style: summary_large_image
     title: "Mohammad Dastgheib | Measuring what AI systems actually do"
-    description: "Research Scientist at thebridge. Experiments, rubrics and benchmarks for AI model evaluation. Authorized to work in the U.S. without sponsorship."
+    description: "Human Factors Specialist at SPECS. Experiments, rubrics and benchmarks for AI model evaluation."
     image: "https://mdastgheib.com/images/profile.jpg"
     creator: "@MoDastgheib"
   navbar:

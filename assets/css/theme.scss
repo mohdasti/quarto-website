@@ -547,6 +547,9 @@ a.stat-callout:hover { color: inherit; }
   font-size: clamp(1.35rem, 2vw, 1.8rem);
   font-weight: 650;
 }
+.experience-body:not(:has(.experience-list)) .experience-meta {
+  margin-bottom: 0;
+}
 .experience-meta {
   margin: 0 0 1.25rem;
   color: var(--ink-soft);

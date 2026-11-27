@@ -1,6 +1,6 @@
 ---
 title: "About Me"
-description: "Research Scientist at thebridge and PhD Candidate at UC Riverside. Model evaluation and measurement, grounded in human factors, psychophysics, and Bayesian modeling."
+description: "Human Factors Specialist at SPECS and PhD Candidate at UC Riverside. Model evaluation and measurement, grounded in human factors, psychophysics, and Bayesian modeling."
 image: /images/profile.jpg
 about:
   template: trestles
@@ -12,9 +12,6 @@ about:
     - icon: github
       text: Github
       href: https://github.com/mohdasti
-    - icon: file-earmark-pdf
-      text: Résumé
-      href: /CV/Resume_MDastgheib.pdf
     - icon: file-earmark-pdf
       text: CV
       href: /CV/CV_MDastgheib.pdf
@@ -107,6 +104,20 @@ The central tool is a handgrip dual-task paradigm that combines concurrent isome
 
 ::: {.edu-entry}
 ::: {.edu-logo}
+<a href="https://www.specs.com/" target="_blank" rel="noopener noreferrer">
+  <img src="/images/specs.png" alt="SPECS logo" />
+</a>
+:::
+::: {.edu-body}
+### Human Factors Specialist
+[SPECS]{.edu-org}
+
+[Santa Monica, CA | Nov 2026 – Present]{.edu-years}
+:::
+:::
+
+::: {.edu-entry}
+::: {.edu-logo}
 <a href="https://www.thebridge.ai" target="_blank" rel="noopener noreferrer">
   <img src="/images/thebridge-mark.png" alt="thebridge logo" />
 </a>
@@ -119,7 +130,7 @@ The central tool is a handgrip dual-task paradigm that combines concurrent isome
 ### Research Scientist
 [thebridge Inc.]{.edu-org}
 
-[San Francisco, CA | Sep 2026 – Present]{.edu-years}
+[San Francisco, CA | Sep 2026 – Nov 2026]{.edu-years}
 
 - Designing measurement frameworks for scoring the quality of group deliberation from conversation transcripts: construct definitions, behaviorally anchored rating scales, and explicit rules for when an item cannot be assessed
 - Planning validation of human raters and LLM judges: reliability on ordinal ratings, human versus model agreement, and tests of whether an automated judge can stand in for a human annotator

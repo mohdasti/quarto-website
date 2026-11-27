@@ -39,14 +39,6 @@ format:
 ## Manuscripts in Progress
 
 ::: {.status-block}
-[Under Review]{.status-label .review}
-
-::: {.pub-list}
-- Dastgheib, M., Sun, A., Yaghoubi, K., Chen, X., Peters, M., Zhang, W., Bennett, I., Seitz, A. *Effects of Concurrent Task Difficulty and Physical Effort on Memory and Perceptual Performance and Pupil Response in Younger Adults.*
-:::
-:::
-
-::: {.status-block}
 [In Preparation]{.status-label .prep}
 
 ::: {.pub-list}
@@ -63,7 +55,7 @@ format:
 ## Dissertations & Theses
 
 ::: {.pub-list}
-- **Doctoral Dissertation (In Progress):** *A Mechanistic Investigation of Physical-Cognitive Effort Interactions and Their Modulation by Aging.* University of California, Riverside.
+- **Doctoral Dissertation (In Progress):** *Effects of Concurrent Task Difficulty and Physical Effort on Cognitive Performance.* University of California, Riverside. Expected 2027.
 - **Master's Thesis:** *The Effects of Self-Guided Meditation and Napping on Memory Consolidation in Humans.* Queen's University. [View on OSF](https://osf.io/preprints/thesiscommons/8t9uq_v1)
 :::
 
