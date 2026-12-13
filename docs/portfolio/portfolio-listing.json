@@ -1,10 +1,10 @@
 {
   "listing": "/portfolio/index.html",
   "items": [
-    "/projects/grader-audit-case-study.html",
-    "/projects/case_study_web.html",
-    "/projects/surgeon-performance-predict2.html",
     "/projects/dual-task-case-study.html",
+    "/projects/surgeon-performance-predict2.html",
+    "/projects/case_study_web.html",
+    "/projects/grader-audit-case-study.html",
     "/projects/memory-and-meditation.html"
   ]
 }

@@ -2,7 +2,7 @@
 title: "Case Study: Auditing the Grader — When 'Prompt Sensitivity' Turned Out to Be a Regex Bug"
 author: "Mohammad Dastgheib"
 date: "2026-09-27"
-order: 1
+order: 4
 format:
   html:
     toc: true

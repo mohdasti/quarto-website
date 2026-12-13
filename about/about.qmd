@@ -1,6 +1,6 @@
 ---
 title: "About Me"
-description: "Human Factors Specialist at SPECS and PhD Candidate at UC Riverside. Model evaluation and measurement, grounded in human factors, psychophysics, and Bayesian modeling."
+description: "Human Factors Specialist at SPECS and PhD Candidate at UC Riverside. Psychophysics and decision modeling for performance under load, with measurement methods for human–system work."
 image: /images/profile.jpg
 about:
   template: trestles
@@ -23,9 +23,9 @@ format:
     output-file: index.html
 ---
 
-I study why performance degrades under pressure: whether the cost shows up in the quality of sensory evidence, in the threshold for acting on it, or elsewhere in the chain. My research uses psychophysics and computational modeling to pull apart dual-task costs in aging, where physical effort, arousal, and perception interact in ways that matter for applied human factors.
+I am a Human Factors Specialist at SPECS and a PhD candidate at UC Riverside. My research asks why performance changes under physical load: whether the cost shows up in perceptual sensitivity, in the quality of evidence feeding a decision, or in the policy used to turn that evidence into an answer. Psychophysics and computational modeling pull those apart in aging, where physical effort, arousal, and perception interact in ways that matter for applied human factors.
 
-The central tool is a handgrip dual-task paradigm that combines concurrent isometric grip, auditory and visual discrimination tasks, pupillometry, and hierarchical Bayesian drift-diffusion modeling. Rather than reporting a single performance score, I model where in the decision process costs appear. That matters if you want to design systems that respond to cognitive state, not just average accuracy.
+The central tool is a handgrip dual-task paradigm that combines concurrent isometric grip, auditory and visual discrimination, pupillometry, and hierarchical Bayesian drift-diffusion modeling. Rather than reporting a single performance score, I locate where in the decision process the cost appears. That matters for systems meant to respond to a user's state, not just average accuracy. Measurement work on rubrics, raters, and graders is a supporting strand of the same toolkit.
 
 ```{=html}
 <p class="about-personal-note">Fluent in English &amp; Persian | Modest conversational French</p>
@@ -43,7 +43,7 @@ The central tool is a handgrip dual-task paradigm that combines concurrent isome
   </div>
   <div class="snapshot-item">
     <i class="fas fa-briefcase"></i>
-    <span>Model evaluation · Human Factors · Research Scientist</span>
+    <span>Human Factors · Decision modeling · Measurement</span>
   </div>
   <div class="snapshot-item">
     <i class="fas fa-camera"></i>
@@ -68,7 +68,7 @@ The central tool is a handgrip dual-task paradigm that combines concurrent isome
 ### PhD in Psychology and Cognitive Neuroscience
 [University of California, Riverside]{.edu-org}
 
-[2021–2026 (Expected)]{.edu-years}
+[2021–Winter 2027 (Expected)]{.edu-years}
 :::
 :::
 

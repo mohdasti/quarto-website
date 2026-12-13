@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="How I treat AI evaluation as measurement: constructs, rubrics, rater reliability, and honest uncertainty. Mental-health evaluation of frontier models is a research direction, not work I have already done.">
+<meta name="description" content="A supporting measurement strand: constructs, rubrics, rater reliability, and honest uncertainty for scores about people and models. Not the primary identity of this site.">
 
 <title>Evaluation – Mohammad Dastgheib</title>
 <style>
@@ -93,13 +93,13 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
 <link rel="stylesheet" href="../assets/listing-default.css">
 
 
-<meta property="og:title" content="Mohammad Dastgheib | Measuring what AI systems actually do">
-<meta property="og:description" content="Human Factors Specialist at SPECS. Experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling.">
+<meta property="og:title" content="Mohammad Dastgheib | Human factors for decisions under load">
+<meta property="og:description" content="Human Factors Specialist at SPECS. Psychophysics, pupillometry, and decision modeling for how people perform when the body is working.">
 <meta property="og:image" content="https://mdastgheib.com/images/profile.jpg">
 <meta property="og:site_name" content="Mohammad Dastgheib">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:title" content="Mohammad Dastgheib | Measuring what AI systems actually do">
-<meta name="twitter:description" content="Human Factors Specialist at SPECS. Experiments, rubrics and benchmarks for AI model evaluation.">
+<meta name="twitter:title" content="Mohammad Dastgheib | Human factors for decisions under load">
+<meta name="twitter:description" content="Human Factors Specialist at SPECS. Psychophysics, pupillometry, and decision modeling for performance under load.">
 <meta name="twitter:image" content="https://mdastgheib.com/images/profile.jpg">
 <meta name="twitter:creator" content="@MoDastgheib">
 <meta name="twitter:card" content="summary_large_image">
@@ -285,20 +285,20 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../evaluation/index.html"> 
-<span class="menu-text">Evaluation</span></a>
+    <a class="nav-link" href="../research/index.html"> 
+<span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../portfolio/index.html"> 
 <span class="menu-text">Work</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../research/index.html"> 
-<span class="menu-text">Research</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../skills/index.html"> 
 <span class="menu-text">Toolkit</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../evaluation/index.html"> 
+<span class="menu-text">Evaluation</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../publications/index.html"> 
@@ -347,7 +347,7 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
 
 <div>
   <div class="description">
-    How I treat AI evaluation as measurement: constructs, rubrics, rater reliability, and honest uncertainty. Mental-health evaluation of frontier models is a research direction, not work I have already done.
+    A supporting measurement strand: constructs, rubrics, rater reliability, and honest uncertainty for scores about people and models. Not the primary identity of this site.
   </div>
 </div>
 
@@ -365,22 +365,22 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
 
 
 <div class="page-lead">
-<p>A benchmark score is a claim about a construct. It needs the same evidence any measurement does: a clear construct, an anchored rubric, rater reliability, validity checks, and honest uncertainty. I use that standard for AI models and for the people deciding with them. Human factors, psychophysics, and Bayesian modeling are the reason the measurement can be defended, not a separate headline.</p>
+<p>This page is a supporting strand, not the site’s lead story. The primary work is <a href="../research/index.html">human factors and decision modeling under load</a>. Evaluation here means treating a score as a measurement claim: a clear construct, an anchored rubric, rater reliability, validity checks, and honest uncertainty, whether the score is about a person, a model, or both.</p>
 </div>
 <section id="what-i-work-on" class="level2">
 <h2 class="anchored" data-anchor-id="what-i-work-on">What I work on</h2>
-<p>Evaluation is measurement. If a score moves, I want to know whether the behavior moved or the instrument did. That means writing down the construct, anchoring the scale to observable behavior, stating when an item cannot be assessed, and checking the grader before interpreting the effect. The public example is a regex audit, not a claim about a product model: <a href="../projects/grader-audit-case-study.html">Auditing the Grader</a>.</p>
+<p>If a score moves, I want to know whether the behavior moved or the instrument did. That means writing down the construct, anchoring the scale to observable behavior, stating when an item cannot be assessed, and checking the grader before interpreting the effect. The public example is a regex audit, not a claim about a product model: <a href="../projects/grader-audit-case-study.html">Auditing the Grader</a>.</p>
 </section>
 <section id="methods-i-have-used" class="level2">
 <h2 class="anchored" data-anchor-id="methods-i-have-used">Methods I have used</h2>
 <p>These are methods that already appear somewhere on this site. I am not listing plans as finished studies.</p>
 <ul>
 <li>Psychophysics and signal detection, on the <a href="../research/index.html">Research</a> page.</li>
-<li>Hierarchical Bayesian models in brms and Stan, used to separate evidence quality from response caution in that same program.</li>
+<li>Hierarchical Bayesian models in brms and Stan, used to place effort’s effect in the decision criterion rather than in evidence quality or caution in that same program.</li>
 <li>Inter-rater reliability (κ, ICC) for annotation quality on surgical video, under Research Assistant I on <a href="../about/index.html">About</a>.</li>
 <li>A grader audit of a rule-based regex. The outputs came from Qwen 2.5 1.5B Instruct and Llama 3.2 1B Instruct. The grader was not an LLM and not a human. <a href="../projects/grader-audit-case-study.html">Case study</a>.</li>
 <li>Calibration with Platt scaling, on the <a href="../projects/surgeon-performance-predict2.html">surgeon dashboard</a> proof of concept. That dashboard was validated on synthetic sessions. Clinical effectiveness remains untested.</li>
-<li>Equivalence tests and validated nulls. On the Research page, effort shifted how much people responded and did not measurably change perceptual sensitivity. That null was bounded with two one-sided tests, not left as “not significant.” <a href="../research/index.html#measure-perception-under-arousal">Measure: perception under arousal</a>.</li>
+<li>Equivalence tests and validated nulls. Equivalence tests rejected an effort × difficulty interaction as large as the one previously reported. <a href="../research/index.html#younger-adults">Younger adults</a>.</li>
 </ul>
 <p>LLM-as-judge validation is work I am planning: reliability on ordinal ratings, human versus model agreement, and whether an automated judge can stand in for a human annotator. I do not have a public agreement result to cite. I am not listing it as a completed method.</p>
 </section>
@@ -824,7 +824,7 @@ gtag('config', 'G-5EPCPLZLYN', { 'anonymize_ip': true});
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Mohammad Dastgheib &nbsp;·&nbsp; AI Model Evaluation · Human Factors · Quantitative UX Research</p>
+<p>© 2026 Mohammad Dastgheib &nbsp;·&nbsp; Human Factors · Quantitative Methods · Model Evaluation</p>
 </div>   
     <div class="nav-footer-center">
 <p><a href="mailto:m.dastgheib@gmail.com" title="Email" aria-label="Email"> <i class="fas fa-envelope"></i> </a> <a href="https://linkedin.com/in/mdastgheib" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener"> <i class="fab fa-linkedin"></i> </a> <a href="https://scholar.google.com/citations?user=SNVpHcUAAAAJ" title="Google Scholar" aria-label="Google Scholar" target="_blank" rel="noopener"> <i class="ai ai-google-scholar"></i> </a> <a href="https://github.com/mohdasti" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"> <i class="fab fa-github"></i> </a> <a href="https://orcid.org/0000-0001-7684-3731" title="ORCID" aria-label="ORCID" target="_blank" rel="noopener"> <i class="ai ai-orcid"></i> </a></p>

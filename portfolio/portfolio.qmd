@@ -1,7 +1,7 @@
 ---
 title: "Portfolio"
 description: |
-  Five case studies. The grader audit comes first: an apparent prompt effect that lived in the grader. The others cover XR interaction, real-time cognitive monitoring, psychophysical modeling, and memory.
+  Five case studies. Dual-task research and applied human factors come first; XR interaction, measurement audits, and foundational memory work follow.
 listing:
   - id: case-studies
     contents: "../projects/*.qmd"

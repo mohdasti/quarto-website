@@ -1,6 +1,6 @@
 ---
 title: "Skills"
-description: "Evaluation and measurement methods first, then the psychophysics, modeling, and computation behind them."
+description: "Psychophysics, physiological measurement, and decision modeling first; evaluation and measurement methods as a supporting strand."
 format:
   html:
     output-file: index.html
@@ -8,22 +8,6 @@ format:
 
 ```{=html}
 <div class="skills-scan-section">
-
-  <div class="skills-group">
-    <h4 class="skills-group-label">
-      <i class="fas fa-balance-scale"></i> Evaluation
-    </h4>
-    <div class="skills-group-badges">
-      <span class="skill-badge">Behaviorally Anchored Rubrics</span>
-      <span class="skill-badge">Not-Assessable Rules</span>
-      <span class="skill-badge">Human Rater Reliability (κ, ICC)</span>
-      <span class="skill-badge">Ordinal Rater Models</span>
-      <span class="skill-badge">Grader and Pipeline Audits</span>
-      <span class="skill-badge">Robustness across Specifications</span>
-      <span class="skill-badge">Human × Human and Human × Agent Studies</span>
-      <span class="skill-badge">LLM-Judge Validation (in progress)</span>
-    </div>
-  </div>
 
   <div class="skills-group">
     <h4 class="skills-group-label">
@@ -57,6 +41,22 @@ format:
       <span class="skill-badge">Machine Learning (RF, XGBoost, SHAP)</span>
       <span class="skill-badge">Platt Scaling / Calibration</span>
       <span class="skill-badge">Sensitivity & Equivalence (TOST / ROPE)</span>
+    </div>
+  </div>
+
+  <div class="skills-group">
+    <h4 class="skills-group-label">
+      <i class="fas fa-balance-scale"></i> Evaluation
+    </h4>
+    <div class="skills-group-badges">
+      <span class="skill-badge">Behaviorally Anchored Rubrics</span>
+      <span class="skill-badge">Not-Assessable Rules</span>
+      <span class="skill-badge">Human Rater Reliability (κ, ICC)</span>
+      <span class="skill-badge">Ordinal Rater Models</span>
+      <span class="skill-badge">Grader and Pipeline Audits</span>
+      <span class="skill-badge">Robustness across Specifications</span>
+      <span class="skill-badge">Human × Human and Human × Agent Studies</span>
+      <span class="skill-badge">LLM-Judge Validation (in progress)</span>
     </div>
   </div>
 
@@ -102,7 +102,7 @@ format:
 ```
 
 ::: {.page-lead}
-This page describes how the [Research](../research/research.qmd) program is implemented through methods, workflow, and computation. It is not a generic résumé. Evaluation and measurement come first. Where a method produced a concrete result, it links to where it was actually used. The dissertation toolkit fills the later sections; XR and interaction methods are grouped at the end as adjacent work.
+This page describes how the [Research](../research/research.qmd) program is implemented through methods, workflow, and computation. It is not a generic résumé. Psychophysics, physiological measurement, and decision modeling come first. Evaluation and measurement methods are a supporting strand. Where a method produced a concrete result, it links to where it was actually used. XR and interaction methods are grouped at the end as adjacent work.
 :::
 
 ::: {.link-row}
@@ -110,6 +110,32 @@ This page describes how the [Research](../research/research.qmd) program is impl
 [CV](../cv.qmd)
 :::
 
+
+---
+
+```{=html}
+<div class="section-card">
+```
+
+## Core research methods
+
+::: {.skills-block}
+### Psychophysics
+
+Design and analysis of auditory and visual same–different discrimination (and related tasks) under load; linking physical effort to sensitivity, bias, and dynamics. Descriptive psychometric functions fit with Psignifit (beta-binomial, free guess/lapse) as a behavioral backbone for the [dissertation](../research/research.qmd).
+
+### Pupillometry
+
+Preprocessing and quality control (blinks, artifacts, valid samples); window-specific validity; gap-aware handling of fragmented missing samples (Kret & Sjak-Shie–style metrics), plus formal missingness diagnostics to check for selection bias before inference.
+
+### Interpretation
+
+Pupil measures inform arousal and effort hypotheses; behavior and formal models remain primary for inference (aligned with [Research](../research/research.qmd)).
+:::
+
+```{=html}
+</div>
+```
 
 ---
 
@@ -135,32 +161,6 @@ Sensitivity analyses and equivalence tests (TOST, ROPE) so a near-zero result ha
 ### Automated judges
 
 LLM-judge validation is in progress: reliability on ordinal ratings, human versus model agreement, and whether an automated judge can stand in for a human annotator. I do not have a public agreement result to report yet. The published grader audit is the regex case above.
-:::
-
-```{=html}
-</div>
-```
-
----
-
-```{=html}
-<div class="section-card">
-```
-
-## Core research methods
-
-::: {.skills-block}
-### Psychophysics
-
-Design and analysis of auditory and visual same–different discrimination (and related tasks) under load; linking physical effort to sensitivity, bias, and dynamics. Descriptive psychometric functions fit with Psignifit (beta-binomial, free guess/lapse) as a behavioral backbone for the [dissertation](../research/research.qmd).
-
-### Pupillometry
-
-Preprocessing and quality control (blinks, artifacts, valid samples); window-specific validity; gap-aware handling of fragmented missing samples (Kret & Sjak-Shie–style metrics), plus formal missingness diagnostics to check for selection bias before inference.
-
-### Interpretation
-
-Pupil measures inform arousal and effort hypotheses; behavior and formal models remain primary for inference (aligned with [Research](../research/research.qmd)).
 :::
 
 ```{=html}

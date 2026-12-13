@@ -20,32 +20,32 @@ website:
   google-analytics:
     tracking-id: "G-5EPCPLZLYN"
     anonymize-ip: true
-  description: "Human Factors Specialist at SPECS and PhD Candidate at UC Riverside. I design experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling."
+  description: "Human Factors Specialist at SPECS and PhD Candidate at UC Riverside. I study how physical effort and arousal change perceptual decisions, and I apply that measurement toolkit to human–system performance."
   favicon: "/images/profile.jpg"
   open-graph:
-    title: "Mohammad Dastgheib | Measuring what AI systems actually do"
-    description: "Human Factors Specialist at SPECS. Experiments, rubrics and benchmarks for evaluating models and human–AI decisions, grounded in psychophysics, rater reliability and Bayesian modeling."
+    title: "Mohammad Dastgheib | Human factors for decisions under load"
+    description: "Human Factors Specialist at SPECS. Psychophysics, pupillometry, and decision modeling for how people perform when the body is working."
     image: "https://mdastgheib.com/images/profile.jpg"
     locale: en_US
   page-navigation: true
   back-to-top-navigation: true
   twitter-card:
     card-style: summary_large_image
-    title: "Mohammad Dastgheib | Measuring what AI systems actually do"
-    description: "Human Factors Specialist at SPECS. Experiments, rubrics and benchmarks for AI model evaluation."
+    title: "Mohammad Dastgheib | Human factors for decisions under load"
+    description: "Human Factors Specialist at SPECS. Psychophysics, pupillometry, and decision modeling for performance under load."
     image: "https://mdastgheib.com/images/profile.jpg"
     creator: "@MoDastgheib"
   navbar:
     search: true
     right:
-      - text: Evaluation
-        href: evaluation/evaluation.qmd
-      - text: Work
-        href: portfolio/portfolio.qmd
       - text: Research
         href: research/research.qmd
+      - text: Work
+        href: portfolio/portfolio.qmd
       - text: Toolkit
         href: skills/skills.qmd
+      - text: Evaluation
+        href: evaluation/evaluation.qmd
       - text: Publications
         href: publications/publications.qmd
       - text: CV
@@ -54,7 +54,7 @@ website:
         href: photography.qmd
         
   page-footer:
-    left: "© 2026 Mohammad Dastgheib &nbsp;·&nbsp; AI Model Evaluation · Human Factors · Quantitative UX Research"
+    left: "© 2026 Mohammad Dastgheib &nbsp;·&nbsp; Human Factors · Quantitative Methods · Model Evaluation"
     center: |
       <a href="mailto:m.dastgheib@gmail.com" title="Email" aria-label="Email">
         <i class="fas fa-envelope"></i>
