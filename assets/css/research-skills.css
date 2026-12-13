@@ -336,6 +336,19 @@ body.quarto-dark .research-adjacent-zone .panel-adjacent {
   font-weight: 600;
 }
 
+.research-source {
+  margin: -0.35rem 0 0.75rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  color: rgba(45, 62, 80, 0.7);
+}
+
+.research-source a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .research-figure figcaption strong {
   font-style: normal;
   font-weight: 600;
@@ -445,6 +458,10 @@ body.quarto-dark .research-figure figcaption {
 
 body.quarto-dark .research-figure figcaption strong {
   color: rgba(232, 234, 240, 0.82);
+}
+
+body.quarto-dark .research-source {
+  color: rgba(232, 234, 240, 0.62);
 }
 
 body.quarto-dark .research-takeaway {

@@ -44,7 +44,7 @@ format:
 ::: {.pub-list}
 - Dastgheib, M., Sun, A., Maniscalco, B., Peters, M., Seitz, A. *Analysis of metacognitive efficiency in younger and older adults in auditory and visual perceptual task.*
 
-- Dastgheib, M., Bennett, I., Seitz, A. *Physical Effort Selectively Impairs Evidence Accumulation Without Altering Response Caution in Older Adults: A Diffusion Model Analysis.*
+- Dastgheib, M., Bennett, I., Seitz, A. *Physical Effort Shifts the Decision Criterion in Older Adults.*
 
 - Dastgheib, M. *Can Grip-Force Dynamics Track Perceptual Strain? A Trial-Level Spectral Analysis in Older Adults.*
 :::
@@ -55,7 +55,7 @@ format:
 ## Dissertations & Theses
 
 ::: {.pub-list}
-- **Doctoral Dissertation (In Progress):** *Effects of Concurrent Task Difficulty and Physical Effort on Cognitive Performance.* University of California, Riverside. Expected 2027.
+- **Doctoral Dissertation (In Progress):** *Effects of Concurrent Task Difficulty and Physical Effort on Cognitive Performance.* University of California, Riverside. Defense expected Winter 2027.
 - **Master's Thesis:** *The Effects of Self-Guided Meditation and Napping on Memory Consolidation in Humans.* Queen's University. [View on OSF](https://osf.io/preprints/thesiscommons/8t9uq_v1)
 :::
 

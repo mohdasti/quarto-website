@@ -35,7 +35,7 @@ The central tool is a handgrip dual-task paradigm that combines concurrent isome
 <div class="about-snapshot">
   <div class="snapshot-item">
     <i class="fas fa-graduation-cap"></i>
-    <span>PhD 2026 (Expected), UC Riverside</span>
+    <span>PhD Winter 2027 (Expected), UC Riverside</span>
   </div>
   <div class="snapshot-item">
     <i class="fas fa-map-marker-alt"></i>

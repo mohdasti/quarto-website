@@ -106,7 +106,7 @@ format:
         <a class="education-logo" href="https://www.ucr.edu" target="_blank" rel="noopener noreferrer" aria-label="University of California, Riverside">
           <img src="/images/ucr.png" alt="University of California, Riverside logo">
         </a>
-        <div><p class="education-degree">PhD, Psychology &amp; Cognitive Neuroscience</p><p class="education-school">UC Riverside · Expected 2027</p></div>
+        <div><p class="education-degree">PhD, Psychology &amp; Cognitive Neuroscience</p><p class="education-school">UC Riverside · Expected Winter 2027</p></div>
       </article>
       <article class="education-card">
         <a class="education-logo" href="https://www.queensu.ca" target="_blank" rel="noopener noreferrer" aria-label="Queen's University">
@@ -159,8 +159,8 @@ format:
         <div class="work-card__image"><img src="/images/simulator_performance_chart.png" alt="Concept chart of dual-task performance" loading="lazy"></div>
         <p class="card-kicker">04 · Research roadmap / in progress</p>
         <h3>Locating the failure point in dual-task performance</h3>
-        <p class="work-card__outcome">Separating evidence quality, response caution, and motor strain.</p>
-        <p class="work-card__desc">A staged dissertation program connecting psychophysics, pupillometry, drift-diffusion modeling, and grip-force signals. Industry applications shown in the case study are concepts, not deployed systems.</p>
+        <p class="work-card__outcome">Separating perceptual sensitivity, evidence quality, and decision policy.</p>
+        <p class="work-card__desc">A three-study dissertation connecting psychophysics, pupillometry, and drift-diffusion modeling. Industry applications shown in the case study are concepts, not deployed systems.</p>
         <div class="method-tags"><span class="method-tag">Psychophysics</span><span class="method-tag">Pupillometry</span><span class="method-tag">Drift diffusion</span></div>
       </a>
       <a class="work-card" href="/projects/memory-and-meditation.html">

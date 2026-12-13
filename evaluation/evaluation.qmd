@@ -43,4 +43,4 @@ This work needs clinical expertise I don't have. I am interested in collaboratin
 
 - [Auditing the Grader](../projects/grader-audit-case-study.qmd). An apparent prompt-sensitivity gap was the regex, not the models.
 - Annotation-quality audits using κ and ICC, summarized on [About](../about/about.qmd#research-assistant-i).
-- A bounded null from the dissertation program: effort did not tune perceptual sensitivity, within a pre-stated equivalence bound. [Research](../research/research.qmd#measure-perception-under-arousal).
+- A bounded null from the dissertation program: equivalence tests rejected an effort × difficulty interaction as large as the one previously reported. [Research](../research/research.qmd#younger-adults).

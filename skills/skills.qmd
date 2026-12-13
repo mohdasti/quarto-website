@@ -214,7 +214,7 @@ LMMs and GLMMs in R (lme4, emmeans) for repeated measures and individual differe
 
 ### Hierarchical Bayesian Wiener DDM (dissertation)
 
-Trial-level decomposition (drift rate, boundary separation, starting point, non-decision time) in brms / CmdStan (multi-chain NUTS). Workflow includes PSIS-LOO model comparison with Pareto-k checks, posterior predictive checks, convergence diagnostics (R-hat, ESS, divergences), and ROPE-based equivalence for near-zero effects. This is what localized effort's cost to evidence quality rather than caution; see [Research](../research/research.qmd) ([code](https://github.com/mohdasti/modeling-pupil-DDM)). Scope and caveats (non-decision time constrained by design; pupil–parameter links exploratory) are stated there.
+Trial-level decomposition (drift rate, boundary separation, starting point, non-decision time) in brms / CmdStan (multi-chain NUTS). Workflow includes PSIS-LOO model comparison with Pareto-k checks, posterior predictive checks, convergence diagnostics (R-hat, ESS, divergences), and ROPE-based equivalence for near-zero effects. This is what placed effort's effect in the decision criterion rather than in evidence quality or caution; see [Research](../research/research.qmd#older-adults-ddm) ([code](https://github.com/mohdasti/modeling-pupil-DDM)). Scope and caveats (small effect, fixed response mapping, pupil links measured before the decision were null) are stated there.
 
 ### Model scrutiny
 
@@ -240,7 +240,7 @@ The [XR case study](../projects/case_study_web.qmd) uses hierarchical Bayesian L
 ::: {.skills-block}
 ### Spectral analysis of sensor data
 
-Single-trial digital signal processing of continuous grip-force traces: zero-phase Butterworth filtering (`scipy.signal`), Welch power spectral density, and band-power feature extraction (e.g., 8–12 Hz tremor vs. 0.5–3 Hz tracking). Used to test whether motor dynamics carry trial-level cognitive strain in the [Motor strand](../research/research.qmd) ([code](https://github.com/mohdasti/dynamometer-analysis)).
+Single-trial digital signal processing of continuous grip-force traces: zero-phase Butterworth filtering (`scipy.signal`), Welch power spectral density, and band-power feature extraction (e.g., 8–12 Hz tremor vs. 0.5–3 Hz tracking). Used to test whether motor dynamics carry trial-level cognitive strain in a [grip-signal analysis](../research/research.qmd#grip-signal) of the dissertation dataset ([code](https://github.com/mohdasti/dynamometer-analysis)).
 
 ### Machine learning and validation
 
